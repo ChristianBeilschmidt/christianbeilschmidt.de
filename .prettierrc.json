@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    "prettier-plugin-astro",
+    "prettier-plugin-tailwindcss",
+    "prettier-plugin-sentences-per-line"
+  ],
+  "tailwindStylesheet": "./src/styles/global.css",
+  "sentencesPerLineAdditionalAbbreviations": ["Dr."],
+  "overrides": [
+    { "files": "*.astro", "options": { "parser": "astro" } },
+    { "files": "*.md", "options": { "proseWrap": "always" } }
+  ]
+}

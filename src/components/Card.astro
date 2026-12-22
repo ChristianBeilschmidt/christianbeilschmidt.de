@@ -13,6 +13,8 @@ const variants = {
 } as const;
 ---
 
-<div class:list={["rounded-sm p-8 drop-shadow-sm", variants[variant], className]}>
+<div
+  class:list={["rounded-sm p-8 drop-shadow-sm", variants[variant], className]}
+>
   <slot />
 </div>

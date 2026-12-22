@@ -9,13 +9,13 @@ const t = useTranslations(Astro.props.lang);
 ---
 
 <footer class="pt-4 pb-8">
-  <p
-    class="my-4 text-center font-title text-lg font-black tracking-wider whitespace-nowrap text-slate-600 uppercase"
-  >
+  <p class="my-4 text-center font-title text-lg font-black tracking-wider whitespace-nowrap text-slate-600 uppercase">
     <span class="text-slate-400">Dr.</span> Christian Beilschmidt
   </p>
   <hr class="mx-auto w-16 border-t-2 border-gray-300" />
   <p class="my-4 text-center text-sm text-slate-400">
-    <a href="/impress/" lang="de" class="hover:underline">{t("footer.legal")}</a>
+    <a href="/impress/" lang="de" class="hover:underline">
+      {t("footer.legal")}
+    </a>
   </p>
 </footer>

@@ -1,0 +1,11 @@
+{
+  "config": {
+    // One sentence per line; longer sentences wrap at 80 characters (MD013).
+    "markdownlint-sentences-per-line": {
+      "additional_abbreviations": ["Dr."],
+    },
+  },
+  "customRules": ["markdownlint-sentences-per-line"],
+  "globs": ["**/*.md"],
+  "ignores": ["node_modules", "dist", ".astro"],
+}

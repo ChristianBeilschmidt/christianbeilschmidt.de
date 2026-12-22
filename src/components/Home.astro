@@ -33,9 +33,7 @@ const selectedPublications = (
 >
   <SiteHeader lang={lang} />
 
-  <main
-    class="flex flex-col-reverse items-center justify-between gap-8 pt-8 lg:flex-row"
-  >
+  <main class="flex flex-col-reverse items-center justify-between gap-8 pt-8 lg:flex-row">
     <div>
       <h1 class="text-4xl font-bold text-sky-700">{t("hero.greeting")}</h1>
       <h2 class="pt-4 pb-8 text-xl font-bold text-slate-400 uppercase">
@@ -62,14 +60,17 @@ const selectedPublications = (
         <a
           href="https://www.geoengine.de"
           class="text-slate-600 hover:text-slate-800 hover:underline"
-          >www.geoengine.de</a
         >
+          www.geoengine.de
+        </a>
       </p>
     </Card>
 
     <Card variant="dark">
       <Image src={githubLogo} alt="GitHub" class="h-14 w-auto" />
-      <p class="py-4 text-justify text-white hyphens-auto">{t("github.text")}</p>
+      <p class="py-4 text-justify text-white hyphens-auto">
+        {t("github.text")}
+      </p>
       <p>
         <a
           href="https://github.com/ChristianBeilschmidt"
@@ -86,23 +87,21 @@ const selectedPublications = (
       </h3>
       <div class="py-4 pl-4">
         <ol class="list-outside list-disc" lang="en">
-          {
-            selectedPublications.map((p) => (
-              <li class="text-slate-800">
-                <span class="text-slate-600">{p.authors.join(", ")}:</span>
-                <br />
-                {p.url ? (
-                  <a href={p.url} class="hover:underline">
-                    {p.title}
-                  </a>
-                ) : (
-                  <span>{p.title}</span>
-                )}
-                <br />
-                <span class="text-slate-600">{p.venue}</span>
-              </li>
-            ))
-          }
+          {selectedPublications.map((p) => (
+            <li class="text-slate-800">
+              <span class="text-slate-600">{p.authors.join(", ")}:</span>
+              <br />
+              {p.url ? (
+                <a href={p.url} class="hover:underline">
+                  {p.title}
+                </a>
+              ) : (
+                <span>{p.title}</span>
+              )}
+              <br />
+              <span class="text-slate-600">{p.venue}</span>
+            </li>
+          ))}
         </ol>
       </div>
     </Card>
@@ -111,36 +110,30 @@ const selectedPublications = (
       <h3 class="text-xl font-black text-slate-600">{t("social.title")}</h3>
       <p class="pt-4 text-slate-600">{t("social.text")}</p>
       <ol class="list-outside list-none py-4">
-        {
-          socials.map((s, i) => (
-            <li class:list={["text-slate-800", i === 1 && "py-4 md:py-8"]}>
-              <a
-                href={s.url}
-                class="flex flex-row items-center gap-2 hover:underline"
-              >
-                <Image src={s.icon} alt="" class="h-16 w-auto" />
-                {s.name}
-              </a>
-            </li>
-          ))
-        }
+        {socials.map((s, i) => (
+          <li class:list={["text-slate-800", i === 1 && "py-4 md:py-8"]}>
+            <a
+              href={s.url}
+              class="flex flex-row items-center gap-2 hover:underline"
+            >
+              <Image src={s.icon} alt="" class="h-16 w-auto" />
+              {s.name}
+            </a>
+          </li>
+        ))}
       </ol>
     </Card>
 
     <Card variant="dark" class="md:col-span-2 md:col-start-2">
-      <h3 class="text-xl font-black text-slate-100">
-        {t("education.title")}
-      </h3>
+      <h3 class="text-xl font-black text-slate-100">{t("education.title")}</h3>
       <div class="py-4 pl-4">
         <ol class="list-outside list-disc">
-          {
-            education.map((e, i) => (
-              <li class:list={["text-slate-100", i === 1 && "py-4 md:py-8"]}>
-                <p>{e.degree[lang]}</p>
-                <p class="text-sm text-slate-200">{e.institution[lang]}</p>
-              </li>
-            ))
-          }
+          {education.map((e, i) => (
+            <li class:list={["text-slate-100", i === 1 && "py-4 md:py-8"]}>
+              <p>{e.degree[lang]}</p>
+              <p class="text-sm text-slate-200">{e.institution[lang]}</p>
+            </li>
+          ))}
         </ol>
       </div>
     </Card>

@@ -35,10 +35,7 @@
   {
     "id": "2026-ml-mit-satellitenbildern-in",
     "title": "ML mit Satellitenbildern in der Geo Engine: Eine Operationalisierung von ML-Diensten",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "FOSSGIS 2026",
     "year": 2026,
     "type": "talk",
@@ -120,10 +117,7 @@
   {
     "id": "2025-biodiversitaetsindikatoren-aus-satellitendaten",
     "title": "Biodiversitätsindikatoren aus Satellitendaten",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "NFDI-Podcast (4) 2025",
     "year": 2025,
     "type": "podcast",
@@ -250,10 +244,7 @@
   {
     "id": "2022-building-interactive-spatio-temporal",
     "title": "Building interactive spatio-temporal analysis portals with Geo Engine: A Digital teaching Tool for multi-spectral data",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "I. Workshop ‘EO Education’ 2022, EO College",
     "year": 2022,
     "type": "talk",
@@ -262,9 +253,7 @@
   {
     "id": "2022-geo-engine-ein-skalierbares",
     "title": "Geo Engine: Ein skalierbares System für interaktive Geoanalysen in der Cloud",
-    "authors": [
-      "Christian Beilschmidt"
-    ],
+    "authors": ["Christian Beilschmidt"],
     "venue": "INNOspace Jahreskonferenz 2022",
     "year": 2022,
     "type": "talk",
@@ -273,10 +262,7 @@
   {
     "id": "2022-geo-engine-exploratory-data",
     "title": "Geo Engine: Exploratory data analysis with spatio-temporal workflow processing",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "FOSS4G 2022",
     "year": 2022,
     "type": "talk",
@@ -300,10 +286,7 @@
   {
     "id": "2022-geoanwendungen-und-verarbeitung-in",
     "title": "Geoanwendungen und-verarbeitung in Rust: ein Einstieg in die GeoRust-Community",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "FOSSGIS 2022",
     "year": 2022,
     "type": "talk",
@@ -312,10 +295,7 @@
   {
     "id": "2022-workflows-in-geo-engine",
     "title": "Workflows in Geo Engine: Von der UI zum Python-Notebook und zurück",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner"],
     "venue": "FOSSGIS 2022",
     "year": 2022,
     "type": "talk",
@@ -337,11 +317,7 @@
   {
     "id": "2021-data-management-101-with",
     "title": "Data management 101 with NFDI4BioDiversity & GFBio",
-    "authors": [
-      "Judith Weber",
-      "Jimena Linares",
-      "Christian Beilschmidt"
-    ],
+    "authors": ["Judith Weber", "Jimena Linares", "Christian Beilschmidt"],
     "venue": "Pre-Meeting Workshop, GfÖ Virtual Annual Meeting 2021",
     "year": 2021,
     "type": "tutorial",
@@ -363,11 +339,7 @@
   {
     "id": "2021-geo-engine-explorative-datenanalyse",
     "title": "Geo Engine: Explorative Datenanalyse mit raum-zeitlicher Workflowverarbeitung",
-    "authors": [
-      "Christian Beilschmidt",
-      "Johannes Drönner",
-      "Michael Mattig"
-    ],
+    "authors": ["Christian Beilschmidt", "Johannes Drönner", "Michael Mattig"],
     "venue": "FOSSGIS 2021",
     "year": 2021,
     "type": "talk",
@@ -433,9 +405,7 @@
   {
     "id": "2019-efficient-point-clustering-for",
     "title": "Efficient Point Clustering for Visualization",
-    "authors": [
-      "Christian Beilschmidt"
-    ],
+    "authors": ["Christian Beilschmidt"],
     "venue": "Dissertation, Philipps-Universität Marburg 2019",
     "year": 2019,
     "type": "thesis",

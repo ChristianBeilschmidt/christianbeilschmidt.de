@@ -12,28 +12,26 @@ const langs = Object.keys(languages) as Lang[];
 ---
 
 <nav aria-label={t("nav.languageSwitch")} class="text-sm sm:text-base">
-  {
-    langs.map((l, i) => (
-      <>
-        {i > 0 && <span class="text-slate-300"> / </span>}
-        {l === current ? (
-          <span class="text-slate-600" aria-current="page">
-            {languages[l]}
-          </span>
-        ) : (
-          <a
-            href={homePath[l]}
-            hreflang={l}
-            lang={l}
-            data-lang={l}
-            class="text-slate-400 hover:text-slate-600 hover:underline"
-          >
-            {languages[l]}
-          </a>
-        )}
-      </>
-    ))
-  }
+  {langs.map((l, i) => (
+    <>
+      {i > 0 && <span class="text-slate-300"> / </span>}
+      {l === current ? (
+        <span class="text-slate-600" aria-current="page">
+          {languages[l]}
+        </span>
+      ) : (
+        <a
+          href={homePath[l]}
+          hreflang={l}
+          lang={l}
+          data-lang={l}
+          class="text-slate-400 hover:text-slate-600 hover:underline"
+        >
+          {languages[l]}
+        </a>
+      )}
+    </>
+  ))}
 </nav>
 
 <script>
