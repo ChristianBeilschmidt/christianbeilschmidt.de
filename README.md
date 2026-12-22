@@ -1,10 +1,36 @@
 # christianbeilschmidt.de
 
-Personal Website
+Personal Website, built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com).
 
-# Resources
+The start page is available in German (`/`) and English (`/en/`); the legal notice (`/impress/`) is German only.
+Visitors whose browser does not prefer German are redirected from `/` to `/en/` unless they picked a language via the switcher.
 
-## Fonts
+## Development
 
-- https://github.com/coz-m/MPLUS_FONTS
+Requires Node.js 26 (see `.nvmrc`).
+
+```sh
+npm install
+npm run dev      # dev server on http://localhost:4321
+npm run build    # static build into dist/
+npm run preview  # serve dist/ locally
+```
+
+- Texts of the start page: `src/i18n/ui.ts`
+- Publications, social links and education: `src/data/profile.ts`
+- Legal notice and privacy policy: `src/pages/impress.astro`
+
+Pushes to `main` are built and deployed to GitHub Pages by `.github/workflows/deploy.yml`.
+
+## Resources
+
+### Fonts
+
+Only self-hosted fonts are used (no system fonts), installed from npm via Fontsource:
+
+- Noto Sans (body text) via [`@fontsource-variable/noto-sans`](https://fontsource.org/fonts/noto-sans)
+- Noto Sans Symbols 2 (symbols such as ✓ ★ ✉) via [`@fontsource/noto-sans-symbols-2`](https://fontsource.org/fonts/noto-sans-symbols-2)
+- Noto Sans Math (arrows and math such as ↵ ⇒ ≤) via [`@fontsource/noto-sans-math`](https://fontsource.org/fonts/noto-sans-math); its `@font-face` is declared in `src/styles/global.css`
+  - all Noto fonts: SIL Open Font License 1.1, [source](https://github.com/notofonts)
+- M PLUS Rounded 1c via [`@fontsource/m-plus-rounded-1c`](https://fontsource.org/fonts/m-plus-rounded-1c) ([source](https://github.com/coz-m/MPLUS_FONTS))
   - SIL Open Font License 1.1

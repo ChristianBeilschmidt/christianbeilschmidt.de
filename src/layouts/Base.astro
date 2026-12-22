@@ -1,0 +1,73 @@
+---
+import "@fontsource/m-plus-rounded-1c/latin-900.css";
+import "@fontsource-variable/noto-sans/wght.css";
+import "@fontsource/noto-sans-symbols-2/400.css";
+import "../styles/global.css";
+import { homePath, languages, type Lang } from "../i18n/ui";
+
+interface Props {
+  title: string;
+  lang: Lang;
+  /** Language versions of this page, used for hreflang links. */
+  alternates?: Partial<Record<Lang, string>>;
+  /** Redirect to /en/ for non-German browsers (start page only). */
+  languageRedirect?: boolean;
+}
+
+const { title, lang, alternates = {}, languageRedirect = false } = Astro.props;
+const site = Astro.site ?? Astro.url;
+const alternateLinks = (Object.keys(languages) as Lang[])
+  .filter((l) => alternates[l])
+  .map((l) => ({ lang: l, href: new URL(alternates[l]!, site).href }));
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    {
+      languageRedirect && (
+        <script is:inline define:vars={{ target: homePath.en }}>
+          try {
+            var stored = localStorage.getItem("lang");
+            var preferred = stored;
+            if (!preferred) {
+              var list = navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || ""];
+              preferred = "en";
+              for (var i = 0; i < list.length; i++) {
+                var code = String(list[i]).toLowerCase();
+                if (code.indexOf("de") === 0) { preferred = "de"; break; }
+                if (code.indexOf("en") === 0) { preferred = "en"; break; }
+              }
+            }
+            if (preferred === "en") location.replace(target);
+          } catch (e) {}
+        </script>
+      )
+    }
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    {
+      alternateLinks.map((a) => (
+        <link rel="alternate" hreflang={a.lang} href={a.href} />
+      ))
+    }
+    {
+      alternates.de && (
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={new URL(alternates.de, site).href}
+        />
+      )
+    }
+    <title>{title}</title>
+  </head>
+  <body
+    class="container mx-auto max-w-5xl space-y-8 bg-slate-50 px-8 sm:px-16"
+  >
+    <slot />
+  </body>
+</html>

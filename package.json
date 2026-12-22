@@ -1,14 +1,23 @@
 {
+  "name": "christianbeilschmidt.de",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
-    "start": "parcel src/index.html",
-    "css:watch": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
-    "css:build": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
-    "web:build": "parcel build src/index.html"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
   },
-  "devDependencies": {
-    "parcel": "^2.4.1",
-    "parcel-reporter-static-files-copy": "^1.3.4",
-    "tailwindcss": "^3.0.24"
-  },
-  "staticFiles": {}
+  "dependencies": {
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "@fontsource/m-plus-rounded-1c": "^5.3.1",
+    "@fontsource/noto-sans-math": "^5.3.1",
+    "@fontsource/noto-sans-symbols-2": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5"
+  }
 }

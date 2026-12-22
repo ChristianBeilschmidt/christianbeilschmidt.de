@@ -1,0 +1,50 @@
+---
+import { homePath, languages, useTranslations, type Lang } from "../i18n/ui";
+
+interface Props {
+  /** Currently shown language; omit on pages that exist in one language only. */
+  current?: Lang;
+}
+
+const { current } = Astro.props;
+const t = useTranslations(current ?? "de");
+const langs = Object.keys(languages) as Lang[];
+---
+
+<nav aria-label={t("nav.languageSwitch")} class="text-sm sm:text-base">
+  {
+    langs.map((l, i) => (
+      <>
+        {i > 0 && <span class="text-slate-300"> / </span>}
+        {l === current ? (
+          <span class="text-slate-600" aria-current="page">
+            {languages[l]}
+          </span>
+        ) : (
+          <a
+            href={homePath[l]}
+            hreflang={l}
+            lang={l}
+            data-lang={l}
+            class="text-slate-400 hover:text-slate-600 hover:underline"
+          >
+            {languages[l]}
+          </a>
+        )}
+      </>
+    ))
+  }
+</nav>
+
+<script>
+  // Remember an explicit language choice so the start page stops redirecting.
+  document.querySelectorAll<HTMLAnchorElement>("a[data-lang]").forEach((a) => {
+    a.addEventListener("click", () => {
+      try {
+        localStorage.setItem("lang", a.dataset.lang ?? "");
+      } catch {
+        // storage unavailable: nothing to remember
+      }
+    });
+  });
+</script>

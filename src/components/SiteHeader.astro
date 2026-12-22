@@ -1,0 +1,19 @@
+---
+import type { Lang } from "../i18n/ui";
+import LanguageSwitch from "./LanguageSwitch.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+---
+
+<header
+  class="flex items-baseline justify-between gap-4 pt-4 font-title font-black tracking-wider whitespace-nowrap text-slate-600 uppercase"
+>
+  <span class="text-lg sm:text-2xl">
+    <span class="text-slate-400">Dr.</span> Christian Beilschmidt
+  </span>
+  <LanguageSwitch current={lang} />
+</header>

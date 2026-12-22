@@ -1,22 +1,14 @@
-<!DOCTYPE html>
-<html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.ico" />
-    <link href="/dist/output.css" rel="stylesheet" />
-    <title>Dr. Christian Beilschmidt</title>
-  </head>
-  <body
-    class="container mx-auto px-8 sm:px-16 space-y-8 bg-slate-50 max-w-screen-lg"
-  >
-    <header>
-      <a
-        href="index.html"
-        class="text-xl font-black text-slate-600 uppercase hover:underline"
-        >&crarr; zurück / back &crarr;</a
-      >
-    </header>
+---
+import Base from "../layouts/Base.astro";
+import LanguageSwitch from "../components/LanguageSwitch.astro";
+import BackLink from "../components/BackLink.astro";
+---
+
+<Base title="Impressum und Datenschutz – Dr. Christian Beilschmidt" lang="de">
+  <header class="flex items-baseline justify-between gap-4 pt-4">
+    <BackLink />
+    <LanguageSwitch />
+  </header>
     <section id="imprint" lang="de">
       <h2 class="text-xl font-bold">Impressum</h2>
       <p><strong>Angaben gemäß § 5 TMG</strong></p>
@@ -29,7 +21,7 @@
       <p></p>
       <p>
         <strong>Kontakt:</strong><br />
-        E-Mail:
+        E-Mail:{" "}
         <a href="mailto:mail@christianbeilschmidt.de" class="mail"
           >mail@christianbeilschmidt.de</a
         >
@@ -82,7 +74,7 @@
         Deutschland<br />
       </p>
       <p>
-        <strong>E-Mail-Adresse</strong>:
+        <strong>E-Mail-Adresse</strong>:{" "}
         <a href="mailto:mail@christianbeilschmidt.de"
           >mail@christianbeilschmidt.de</a
         >
@@ -131,7 +123,7 @@
             <strong
               >Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO)</strong
             >
-            - Die Verarbeitung ist zur Wahrung der berechtigten Interessen des
+            {" "}- Die Verarbeitung ist zur Wahrung der berechtigten Interessen des
             Verantwortlichen oder eines Dritten erforderlich, sofern nicht die
             Interessen oder Grundrechte und Grundfreiheiten der betroffenen
             Person, die den Schutz personenbezogener Daten erfordern,
@@ -345,12 +337,7 @@
         >
       </p>
     </section>
-    <footer class="pb-8">
-      <a
-        href="index.html"
-        class="text-xl font-black text-slate-600 uppercase hover:underline"
-        >&crarr; zurück / back &crarr;</a
-      >
-    </footer>
-  </body>
-</html>
+  <footer class="pb-8">
+    <BackLink />
+  </footer>
+</Base>
