@@ -39,6 +39,25 @@ Pushes to `main` build and deploy via `.github/workflows/deploy.yml` (official
 Pages actions; Pages source is "GitHub Actions", not a gh-pages branch).
 Pull requests are built but not deployed.
 
+**PageSpeed.** After changes to layout, fonts, images or scripts, check the
+deployed pages (`/`, `/en/`, `/impress/`) on mobile and desktop with
+[PageSpeed Insights](https://pagespeed.web.dev/).
+Keep all four categories (performance, accessibility, best practices, SEO) at 95
+or above.
+Performance varies between runs with network and throttling, so repeat a single
+lower run before acting on it; the other three are deterministic, so a lost
+point there usually points to a real issue worth fixing.
+The keyless PageSpeed API often hits its daily quota; then run Lighthouse
+locally, which uses the same audits:
+
+```sh
+npx lighthouse https://www.christianbeilschmidt.de/ --preset=desktop
+npx lighthouse https://www.christianbeilschmidt.de/  # mobile
+```
+
+Lighthouse needs a Chrome or Chromium binary (set `CHROME_PATH` if it is not
+found).
+
 ## Architecture
 
 **Languages and routing.** German is the default locale at `/`, English at

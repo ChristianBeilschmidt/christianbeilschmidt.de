@@ -31,6 +31,7 @@ const linkArrow =
 
 <Base
   title={t("site.title")}
+  description={t("site.description")}
   lang={lang}
   alternates={homePath}
   languageRedirect={lang === "de"}
@@ -72,7 +73,7 @@ const linkArrow =
 
     <Section id="work" title={t("work.title")}>
       <div class="flex flex-wrap items-start gap-8">
-        <div class="w-36 flex-none">
+        <div class="w-40 flex-none">
           <Image src={geoEngine} alt="Geo Engine" class="h-10 w-auto" />
         </div>
         <div class="min-w-0 flex-[1_1_260px]">
@@ -89,7 +90,7 @@ const linkArrow =
         </div>
       </div>
       <div class="mt-10 flex flex-wrap items-start gap-8 border-t border-line-soft pt-10">
-        <div class="w-36 flex-none">
+        <div class="w-40 flex-none">
           <div class="flex size-10 items-center justify-center rounded-[10px] bg-ink">
             <svg
               width="22"

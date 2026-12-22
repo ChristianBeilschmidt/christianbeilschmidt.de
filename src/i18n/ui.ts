@@ -16,6 +16,8 @@ export const homePath: Record<Lang, string> = {
 export const ui = {
   de: {
     "site.title": "Dr. Christian Beilschmidt",
+    "site.description":
+      "Dr. Christian Beilschmidt, Informatiker und Mitgründer der Geo Engine GmbH: Geodaten, Datenbanksysteme und Softwarearchitektur.",
     "nav.main": "Hauptnavigation",
     "nav.work": "Arbeit",
     "nav.publications": "Publikationen",
@@ -30,7 +32,7 @@ export const ui = {
     "work.title": "Arbeit",
     "geoEngine.role": "Mitgründer",
     "geoEngine.text":
-      "Eine cloudbasierte Analyseplattform, die Datenquellen so verbindet, dass Data Scientists sie interaktiv über Zeitintervalle verarbeiten und visuell analysieren können. Ergebnisse fließen über Schnittstellen in Machine-Learning-Frameworks und Geschäftsprozesse oder als interaktive App zu Entscheidungsträgern.",
+      "Eine cloudfähige Analyseplattform, die Datenquellen so verbindet, dass Data Scientists sie interaktiv über Zeitintervalle verarbeiten und visuell analysieren können. Ergebnisse fließen über Schnittstellen in Machine-Learning-Frameworks und Geschäftsprozesse oder als interaktive App zu Entscheidungsträgern.",
     "openSource.title": "Open Source",
     "openSource.text":
       "Viel von meinem Code ist öffentlich auf GitHub. Schau dir gern die Projekte an, an denen ich mitarbeite.",
@@ -42,6 +44,8 @@ export const ui = {
   },
   en: {
     "site.title": "Dr. Christian Beilschmidt",
+    "site.description":
+      "Dr. Christian Beilschmidt, computer scientist and co-founder of Geo Engine GmbH: geodata, database systems and software architecture.",
     "nav.main": "Main navigation",
     "nav.work": "Work",
     "nav.publications": "Publications",
@@ -56,7 +60,7 @@ export const ui = {
     "work.title": "Work",
     "geoEngine.role": "Co-founder",
     "geoEngine.text":
-      "A cloud-based analysis platform that connects data sources so that data scientists can process them interactively over time intervals and analyse them visually. Results flow through interfaces into machine learning frameworks and business processes, or reach decision makers as an interactive app.",
+      "A cloud-ready analysis platform that connects data sources so that data scientists can process them interactively over time intervals and analyse them visually. Results flow through interfaces into machine learning frameworks and business processes, or reach decision makers as an interactive app.",
     "openSource.title": "Open Source",
     "openSource.text":
       "Much of my code is public on GitHub. Feel free to check out the projects I contribute to.",

@@ -7,6 +7,8 @@ import { homePath, languages, type Lang } from "../i18n/ui";
 
 interface Props {
   title: string;
+  /** Meta description for search engines. */
+  description: string;
   lang: Lang;
   /** Language versions of this page, used for hreflang links. */
   alternates?: Partial<Record<Lang, string>>;
@@ -14,7 +16,13 @@ interface Props {
   languageRedirect?: boolean;
 }
 
-const { title, lang, alternates = {}, languageRedirect = false } = Astro.props;
+const {
+  title,
+  description,
+  lang,
+  alternates = {},
+  languageRedirect = false,
+} = Astro.props;
 const site = Astro.site ?? Astro.url;
 const alternateLinks = (Object.keys(languages) as Lang[])
   .filter((l) => alternates[l])
@@ -58,6 +66,7 @@ const alternateLinks = (Object.keys(languages) as Lang[])
       />
     )}
     <title>{title}</title>
+    <meta name="description" content={description} />
   </head>
   <body class="bg-white font-sans text-ink antialiased">
     <div class="mx-auto max-w-[1080px] px-[clamp(20px,5vw,40px)]">
