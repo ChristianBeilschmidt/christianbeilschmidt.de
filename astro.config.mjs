@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   site: "https://www.christianbeilschmidt.de",
+  // Keep whitespace as written: compression dropped spaces before inline links.
+  compressHTML: false,
   i18n: {
     locales: ["de", "en"],
     defaultLocale: "de",

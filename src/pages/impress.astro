@@ -2,6 +2,8 @@
 import Base from "../layouts/Base.astro";
 import LanguageSwitch from "../components/LanguageSwitch.astro";
 import BackLink from "../components/BackLink.astro";
+
+const email = "mail@christianbeilschmidt.de";
 ---
 
 <Base title="Impressum und Datenschutz – Dr. Christian Beilschmidt" lang="de">
@@ -9,335 +11,216 @@ import BackLink from "../components/BackLink.astro";
     <BackLink />
     <LanguageSwitch />
   </header>
-    <section id="imprint" lang="de">
-      <h2 class="text-xl font-bold">Impressum</h2>
-      <p><strong>Angaben gemäß § 5 TMG</strong></p>
-      <p>
-        Dr. Christian Beilschmidt<br />
-        Merkenicher Straße 170<br />
-        50735 Köln<br />
-        Deutschland
-      </p>
-      <p></p>
-      <p>
-        <strong>Kontakt:</strong><br />
-        E-Mail:{" "}
-        <a href="mailto:mail@christianbeilschmidt.de" class="mail"
-          >mail@christianbeilschmidt.de</a
-        >
-      </p>
-    </section>
-    <section id="privacy" lang="de">
-      <h2 class="text-xl font-bold">Datenschutzerklärung</h2>
-      <h3 id="m14" class="text-lg font-semibold">Einleitung</h3>
-      <p>
-        Mit der folgenden Datenschutzerklärung möchten wir Sie darüber
-        aufklären, welche Arten Ihrer personenbezogenen Daten (nachfolgend auch
-        kurz als "Daten“ bezeichnet) wir zu welchen Zwecken und in welchem
-        Umfang verarbeiten. Die Datenschutzerklärung gilt für alle von uns
-        durchgeführten Verarbeitungen personenbezogener Daten, sowohl im Rahmen
-        der Erbringung unserer Leistungen als auch insbesondere auf unseren
-        Webseiten, in mobilen Applikationen sowie innerhalb externer
-        Onlinepräsenzen, wie z.B. unserer Social-Media-Profile (nachfolgend
-        zusammenfassend bezeichnet als "Onlineangebot“).
-      </p>
-      <p>Stand: 27. September 2019</p>
-      <h3 class="text-lg font-semibold">Inhaltsübersicht</h3>
-      <ul class="index">
-        <li><a class="index-link" href="#m14"> Einleitung</a></li>
-        <li><a class="index-link" href="#m3"> Verantwortlicher</a></li>
-        <li>
-          <a class="index-link" href="#mOverview">
-            Übersicht der Verarbeitungen</a
-          >
-        </li>
-        <li>
-          <a class="index-link" href="#m13"> Maßgebliche Rechtsgrundlagen</a>
-        </li>
-        <li><a class="index-link" href="#m27"> Sicherheitsmaßnahmen</a></li>
-        <li>
-          <a class="index-link" href="#m225">
-            Bereitstellung des Onlineangebotes und Webhosting</a
-          >
-        </li>
-        <li><a class="index-link" href="#m12"> Löschung von Daten</a></li>
-        <li>
-          <a class="index-link" href="#m15">
-            Änderung und Aktualisierung der Datenschutzerklärung</a
-          >
-        </li>
-        <li><a class="index-link" href="#m42"> Begriffsdefinitionen</a></li>
-      </ul>
-      <h3 id="m3" class="text-lg font-semibold">Verantwortlicher</h3>
-      <p>
-        Dr. Christian Beilschmidt<br />Merkenicher Straße 170<br />50735 Köln,
-        Deutschland<br />
-      </p>
-      <p>
-        <strong>E-Mail-Adresse</strong>:{" "}
-        <a href="mailto:mail@christianbeilschmidt.de"
-          >mail@christianbeilschmidt.de</a
-        >
-      </p>
-      <h3 id="mOverview" class="text-lg font-semibold">
-        Übersicht der Verarbeitungen
-      </h3>
-      <p>
-        Die nachfolgende Übersicht fasst die Arten der verarbeiteten Daten und
-        die Zwecke ihrer Verarbeitung zusammen und verweist auf die betroffenen
-        Personen.
-      </p>
-      <h4 class="text-lg">Arten der verarbeiteten Daten</h4>
-      <ul>
-        <li><p>Inhaltsdaten (z.B. Texteingaben, Fotografien, Videos).</p></li>
-        <li>
-          <p>
-            Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).
-          </p>
-        </li>
-        <li>
-          <p>
-            Nutzungsdaten (z.B. besuchte Webseiten, Interesse an Inhalten,
-            Zugriffszeiten).
-          </p>
-        </li>
-      </ul>
-      <h4 class="text-lg">Kategorien betroffener Personen</h4>
-      <ul>
-        <li>
-          <p>Nutzer (z.B. Webseitenbesucher, Nutzer von Onlinediensten).</p>
-        </li>
-      </ul>
-      <h4 id="m13" class="text-lg">Maßgebliche Rechtsgrundlagen</h4>
-      <p>
-        Im Folgenden teilen wir die Rechtsgrundlagen der
-        Datenschutzgrundverordnung (DSGVO), auf deren Basis wir die
-        personenbezogenen Daten verarbeiten, mit. Bitte beachten Sie, dass
-        zusätzlich zu den Regelungen der DSGVO die nationalen
-        Datenschutzvorgaben in Ihrem bzw. unserem Wohn- und Sitzland gelten
-        können.
-      </p>
-      <ul>
-        <li>
-          <p>
-            <strong
-              >Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f. DSGVO)</strong
-            >
-            {" "}- Die Verarbeitung ist zur Wahrung der berechtigten Interessen des
-            Verantwortlichen oder eines Dritten erforderlich, sofern nicht die
-            Interessen oder Grundrechte und Grundfreiheiten der betroffenen
-            Person, die den Schutz personenbezogener Daten erfordern,
-            überwiegen.
-          </p>
-        </li>
-      </ul>
-      <p>
-        <strong>Nationale Datenschutzregelungen in Deutschland</strong>:
-        Zusätzlich zu den Datenschutzregelungen der Datenschutz-Grundverordnung
-        gelten nationale Regelungen zum Datenschutz in Deutschland. Hierzu
-        gehört insbesondere das Gesetz zum Schutz vor Missbrauch
-        personenbezogener Daten bei der Datenverarbeitung
-        (Bundesdatenschutzgesetz – BDSG). Das BDSG enthält insbesondere
-        Spezialregelungen zum Recht auf Auskunft, zum Recht auf Löschung, zum
-        Widerspruchsrecht, zur Verarbeitung besonderer Kategorien
-        personenbezogener Daten, zur Verarbeitung für andere Zwecke und zur
-        Übermittlung sowie automatisierten Entscheidungsfindung im Einzelfall
-        einschließlich Profiling. Des Weiteren regelt es die Datenverarbeitung
-        für Zwecke des Beschäftigungsverhältnisses (§ 26 BDSG), insbesondere im
-        Hinblick auf die Begründung, Durchführung oder Beendigung von
-        Beschäftigungsverhältnissen sowie die Einwilligung von Beschäftigten.
-        Ferner können Landesdatenschutzgesetze der einzelnen Bundesländer zur
-        Anwendung gelangen.
-      </p>
-      <h3 id="m27" class="text-lg font-semibold">Sicherheitsmaßnahmen</h3>
-      <p>
-        Wir treffen nach Maßgabe der gesetzlichen Vorgaben unter
-        Berücksichtigung des Stands der Technik, der Implementierungskosten und
-        der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie
-        der unterschiedlichen Eintrittswahrscheinlichkeiten und des Ausmaßes der
-        Bedrohung der Rechte und Freiheiten natürlicher Personen geeignete
-        technische und organisatorische Maßnahmen, um ein dem Risiko
-        angemessenes Schutzniveau zu gewährleisten.
-      </p>
-      <p>
-        Zu den Maßnahmen gehören insbesondere die Sicherung der Vertraulichkeit,
-        Integrität und Verfügbarkeit von Daten durch Kontrolle des physischen
-        und elektronischen Zugangs zu den Daten als auch des sie betreffenden
-        Zugriffs, der Eingabe, der Weitergabe, der Sicherung der Verfügbarkeit
-        und ihrer Trennung. Des Weiteren haben wir Verfahren eingerichtet, die
-        eine Wahrnehmung von Betroffenenrechten, die Löschung von Daten und
-        Reaktionen auf die Gefährdung der Daten gewährleisten. Ferner
-        berücksichtigen wir den Schutz personenbezogener Daten bereits bei der
-        Entwicklung bzw. Auswahl von Hardware, Software sowie Verfahren
-        entsprechend dem Prinzip des Datenschutzes, durch Technikgestaltung und
-        durch datenschutzfreundliche Voreinstellungen.
-      </p>
-      <p>
-        <strong>SSL-Verschlüsselung (https)</strong>: Um Ihre via unser
-        Online-Angebot übermittelten Daten zu schützen, nutzen wir eine
-        SSL-Verschlüsselung. Sie erkennen derart verschlüsselte Verbindungen an
-        dem Präfix https:// in der Adresszeile Ihres Browsers.
-      </p>
-      <h3 id="m225" class="text-lg font-semibold">
-        Bereitstellung des Onlineangebotes und Webhosting
-      </h3>
-      <p>
-        Um unser Onlineangebot sicher und effizient bereitstellen zu können,
-        nehmen wir die Leistungen von einem oder mehreren Webhosting-Anbietern
-        in Anspruch, von deren Servern (bzw. von ihnen verwalteten Servern) das
-        Onlineangebot abgerufen werden kann. Zu diesen Zwecken können wir
-        Infrastruktur- und Plattformdienstleistungen, Rechenkapazität,
-        Speicherplatz und Datenbankdienste sowie Sicherheitsleistungen und
-        technische Wartungsleistungen in Anspruch nehmen.
-      </p>
-      <p>
-        Zu den im Rahmen der Bereitstellung des Hostingangebotes verarbeiteten
-        Daten können alle die Nutzer unseres Onlineangebotes betreffenden
-        Angaben gehören, die im Rahmen der Nutzung und der Kommunikation
-        anfallen. Hierzu gehören regelmäßig die IP-Adresse, die notwendig ist,
-        um die Inhalte von Onlineangeboten an Browser ausliefern zu können, und
-        alle innerhalb unseres Onlineangebotes oder von Webseiten getätigten
-        Eingaben.
-      </p>
-      <p>
-        <strong>E-Mail-Versand und -Hosting</strong>: Die von uns in Anspruch
-        genommenen Webhosting-Leistungen umfassen ebenfalls den Versand, den
-        Empfang sowie die Speicherung von E-Mails. Zu diesen Zwecken werden die
-        Adressen der Empfänger sowie Absender als auch weitere Informationen
-        betreffend den E-Mailversand (z.B. die beteiligten Provider) sowie die
-        Inhalte der jeweiligen E-Mails verarbeitet. Die vorgenannten Daten
-        können ferner zu Zwecken der Erkennung von SPAM verarbeitet werden. Wir
-        bitten darum, zu beachten, dass E-Mails im Internet grundsätzlich nicht
-        verschlüsselt versendet werden. Im Regelfall werden E-Mails zwar auf dem
-        Transportweg verschlüsselt, aber (sofern kein sogenanntes
-        Ende-zu-Ende-Verschlüsselungsverfahren eingesetzt wird) nicht auf den
-        Servern, von denen sie abgesendet und empfangen werden. Wir können daher
-        für den Übertragungsweg der E-Mails zwischen dem Absender und dem
-        Empfang auf unserem Server keine Verantwortung übernehmen.
-      </p>
-      <p>
-        <strong>Erhebung von Zugriffsdaten und Logfiles</strong>: Wir selbst
-        (bzw. unser Webhostinganbieter) erheben Daten zu jedem Zugriff auf den
-        Server (sogenannte Serverlogfiles). Zu den Serverlogfiles können die
-        Adresse und Name der abgerufenen Webseiten und Dateien, Datum und
-        Uhrzeit des Abrufs, übertragene Datenmengen, Meldung über erfolgreichen
-        Abruf, Browsertyp nebst Version, das Betriebssystem des Nutzers,
-        Referrer URL (die zuvor besuchte Seite) und im Regelfall IP-Adressen und
-        der anfragende Provider gehören.
-      </p>
-      <p>
-        Die Serverlogfiles können zum einen zu Zwecken der Sicherheit eingesetzt
-        werden, z.B., um eine Überlastung der Server zu vermeiden (insbesondere
-        im Fall von missbräuchlichen Angriffen, sogenannten DDoS-Attacken) und
-        zum anderen, um die Auslastung der Server und ihre Stabilität
-        sicherzustellen.
-      </p>
-      <ul class="m-elements">
-        <li>
-          <p>
-            <strong>Verarbeitete Datenarten:</strong> Inhaltsdaten (z.B.
-            Texteingaben, Fotografien, Videos), Nutzungsdaten (z.B. besuchte
-            Webseiten, Interesse an Inhalten, Zugriffszeiten),
-            Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen).
-          </p>
-        </li>
-        <li>
-          <p>
-            <strong>Betroffene Personen:</strong> Nutzer (z.B.
-            Webseitenbesucher, Nutzer von Onlinediensten).
-          </p>
-        </li>
-        <li>
-          <p>
-            <strong>Rechtsgrundlagen:</strong> Berechtigte Interessen (Art. 6
-            Abs. 1 S. 1 lit. f. DSGVO).
-          </p>
-        </li>
-      </ul>
-      <h3 id="m12" class="text-lg font-semibold">Löschung von Daten</h3>
-      <p>
-        Die von uns verarbeiteten Daten werden nach Maßgabe der gesetzlichen
-        Vorgaben gelöscht, sobald deren zur Verarbeitung erlaubten
-        Einwilligungen widerrufen werden oder sonstige Erlaubnisse entfallen
-        (z.B., wenn der Zweck der Verarbeitung dieser Daten entfallen ist oder
-        sie für den Zweck nicht erforderlich sind).
-      </p>
-      <p>
-        Sofern die Daten nicht gelöscht werden, weil sie für andere und
-        gesetzlich zulässige Zwecke erforderlich sind, wird deren Verarbeitung
-        auf diese Zwecke beschränkt. D.h., die Daten werden gesperrt und nicht
-        für andere Zwecke verarbeitet. Das gilt z.B. für Daten, die aus handels-
-        oder steuerrechtlichen Gründen aufbewahrt werden müssen oder deren
-        Speicherung zur Geltendmachung, Ausübung oder Verteidigung von
-        Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen
-        oder juristischen Person erforderlich ist.
-      </p>
-      <p>
-        Weitere Hinweise zu der Löschung von personenbezogenen Daten können
-        ferner im Rahmen der einzelnen Datenschutzhinweise dieser
-        Datenschutzerklärung erfolgen.
-      </p>
-      <ul class="m-elements"></ul>
-      <h3 id="m15" class="text-lg font-semibold">
-        Änderung und Aktualisierung der Datenschutzerklärung
-      </h3>
-      <p>
-        Wir bitten Sie, sich regelmäßig über den Inhalt unserer
-        Datenschutzerklärung zu informieren. Wir passen die Datenschutzerklärung
-        an, sobald die Änderungen der von uns durchgeführten Datenverarbeitungen
-        dies erforderlich machen. Wir informieren Sie, sobald durch die
-        Änderungen eine Mitwirkungshandlung Ihrerseits (z.B. Einwilligung) oder
-        eine sonstige individuelle Benachrichtigung erforderlich wird.
-      </p>
-      <h3 id="m42" class="text-lg font-semibold">Begriffsdefinitionen</h3>
-      <p>
-        In diesem Abschnitt erhalten Sie eine Übersicht über die in dieser
-        Datenschutzerklärung verwendeten Begrifflichkeiten. Viele der Begriffe
-        sind dem Gesetz entnommen und vor allem im Art. 4 DSGVO definiert. Die
-        gesetzlichen Definitionen sind verbindlich. Die nachfolgenden
-        Erläuterungen sollen dagegen vor allem dem Verständnis dienen. Die
-        Begriffe sind alphabetisch sortiert.
-      </p>
-      <ul class="glossary">
-        <li>
-          <strong>Personenbezogene Daten:</strong> "Personenbezogene Daten“ sind
-          alle Informationen, die sich auf eine identifizierte oder
-          identifizierbare natürliche Person (im Folgenden "betroffene Person“)
-          beziehen; als identifizierbar wird eine natürliche Person angesehen,
-          die direkt oder indirekt, insbesondere mittels Zuordnung zu einer
-          Kennung wie einem Namen, zu einer Kennnummer, zu Standortdaten, zu
-          einer Online-Kennung (z.B. Cookie) oder zu einem oder mehreren
-          besonderen Merkmalen identifiziert werden kann, die Ausdruck der
-          physischen, physiologischen, genetischen, psychischen,
-          wirtschaftlichen, kulturellen oder sozialen Identität dieser
-          natürlichen Person sind.
-        </li>
-        <li>
-          <strong>Verantwortlicher:</strong> Als "Verantwortlicher“ wird die
-          natürliche oder juristische Person, Behörde, Einrichtung oder andere
-          Stelle, die allein oder gemeinsam mit anderen über die Zwecke und
-          Mittel der Verarbeitung von personenbezogenen Daten entscheidet,
-          bezeichnet.
-        </li>
-        <li>
-          <strong>Verarbeitung:</strong> "Verarbeitung" ist jeder mit oder ohne
-          Hilfe automatisierter Verfahren ausgeführte Vorgang oder jede solche
-          Vorgangsreihe im Zusammenhang mit personenbezogenen Daten. Der Begriff
-          reicht weit und umfasst praktisch jeden Umgang mit Daten, sei es das
-          Erheben, das Auswerten, das Speichern, das Übermitteln oder das
-          Löschen.
-        </li>
-      </ul>
-      <p class="seal">
-        <a
-          href="https://datenschutz-generator.de/?l=de"
-          title="Rechtstext von Dr. Schwenke - für weitere Informationen bitte anklicken."
-          target="_blank"
-          >Erstellt mit Datenschutz-Generator.de von Dr. jur. Thomas Schwenke</a
-        >
-      </p>
-    </section>
+
+  <section id="impressum" class="legal space-y-3">
+    <h2>Impressum</h2>
+    <p><strong>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</strong></p>
+    <p>
+      Dr. Christian Beilschmidt<br />
+      Merkenicher Straße 170<br />
+      50735 Köln<br />
+      Deutschland
+    </p>
+    <p>
+      <strong>Kontakt</strong><br />
+      E-Mail: <a href={`mailto:${email}`}>{email}</a>
+    </p>
+  </section>
+
+  <section id="datenschutz" class="legal space-y-3">
+    <h2>Datenschutzerklärung</h2>
+    <p>
+      Diese Datenschutzerklärung informiert Sie darüber, welche
+      personenbezogenen Daten beim Besuch dieser Website verarbeitet werden, zu
+      welchen Zwecken und auf welcher Rechtsgrundlage, und welche Rechte Sie
+      haben.
+    </p>
+
+    <h3 id="verantwortlicher">1. Verantwortlicher</h3>
+    <p>
+      Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br
+      />
+      Dr. Christian Beilschmidt, Merkenicher Straße 170, 50735 Köln,
+      Deutschland<br />
+      E-Mail: <a href={`mailto:${email}`}>{email}</a>
+    </p>
+    <p>
+      Diese Website ist ein privates Angebot. Ein Datenschutzbeauftragter ist
+      nicht bestellt und gesetzlich nicht vorgeschrieben.
+    </p>
+
+    <h3 id="ueberblick">2. Überblick</h3>
+    <p>
+      Diese Website ist bewusst sparsam gebaut. Sie verwendet keine Cookies,
+      keine Analyse- oder Tracking-Dienste, keine Werbung und keine
+      eingebetteten Inhalte Dritter wie Videos, Karten oder Social-Media-Plugins.
+      Schriftarten und Bilder werden vom selben Server ausgeliefert wie die
+      Seite selbst; beim Aufruf werden also keine Daten an Schriftarten- oder
+      Bilddienste übertragen.
+    </p>
+    <p>Personenbezogene Daten werden nur in folgenden Fällen verarbeitet:</p>
+    <ul>
+      <li>beim Aufruf der Website durch den Hosting-Anbieter (Abschnitt 3),</li>
+      <li>
+        wenn Sie über den Sprachumschalter eine Sprache wählen, wird diese Wahl
+        in Ihrem Browser gespeichert (Abschnitt 4),
+      </li>
+      <li>wenn Sie mir eine E-Mail schreiben (Abschnitt 5).</li>
+    </ul>
+
+    <h3 id="hosting">3. Hosting bei GitHub Pages und Server-Logfiles</h3>
+    <p>
+      Diese Website wird über den Dienst GitHub Pages bereitgestellt. Anbieter
+      ist GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107,
+      USA; für Nutzer im Europäischen Wirtschaftsraum ist zudem GitHub B.V.,
+      Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande, zuständig.
+    </p>
+    <p>
+      Beim Aufruf der Website überträgt Ihr Browser technisch bedingt Daten an
+      die Server von GitHub. Dazu gehören insbesondere Ihre IP-Adresse, Datum
+      und Uhrzeit des Abrufs, die aufgerufene Adresse, die übertragene
+      Datenmenge, die zuvor besuchte Seite (Referrer) sowie Angaben zu Browser
+      und Betriebssystem. Nach eigenen Angaben protokolliert GitHub die
+      IP-Adressen der Besucher von GitHub-Pages-Seiten und speichert sie zu
+      Sicherheitszwecken.
+    </p>
+    <p>
+      <strong>Zweck:</strong> Auslieferung der Website, Gewährleistung von
+      Stabilität und Sicherheit sowie Abwehr von Missbrauch und Angriffen.<br />
+      <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO. Mein
+      berechtigtes Interesse liegt in einer sicheren, zuverlässigen und
+      kostengünstigen Bereitstellung dieser Website.<br />
+      <strong>Speicherdauer:</strong> Über die Speicherdauer entscheidet GitHub
+      nach dem jeweiligen Zweck und gesetzlichen Pflichten. Ich selbst habe
+      keinen Zugriff auf diese Logdaten und werte sie nicht aus.<br />
+      <strong>Übermittlung in die USA:</strong> Dabei können Daten in die USA
+      übermittelt werden. GitHub, Inc. ist nach dem EU-US Data Privacy Framework
+      zertifiziert; die Übermittlung stützt sich auf den
+      Angemessenheitsbeschluss der Europäischen Kommission vom 10. Juli 2023
+      (Art. 45 DSGVO).
+    </p>
+    <p>
+      Weitere Informationen finden Sie in der
+      <a
+        href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement"
+        >Datenschutzerklärung von GitHub</a
+      >.
+    </p>
+
+    <h3 id="sprachwahl">4. Speicherung der Sprachwahl im Browser</h3>
+    <p>
+      Die Startseite gibt es auf Deutsch und Englisch. Wählen Sie über den
+      Sprachumschalter („DE / EN“) eine Sprache, wird diese Wahl im lokalen
+      Speicher Ihres Browsers (localStorage) unter dem Schlüssel „lang“ mit dem
+      Wert „de“ oder „en“ abgelegt, damit die Seite Sie beim nächsten Besuch in
+      dieser Sprache anzeigt. Solange Sie keine Sprache gewählt haben, leitet
+      die deutsche Startseite Besucher, deren Browser Deutsch nicht bevorzugt,
+      auf die englische Fassung weiter. Dafür wertet ein Skript in Ihrem Browser
+      die Spracheinstellung des Browsers aus; gespeichert oder übertragen wird
+      dabei nichts.
+    </p>
+    <p>
+      Der Wert verlässt Ihren Browser nicht und wird nicht an mich oder Dritte
+      übertragen. Er bleibt gespeichert, bis Sie ihn über die Einstellungen
+      Ihres Browsers löschen.<br />
+      <strong>Rechtsgrundlage:</strong> Die Speicherung ist unbedingt
+      erforderlich, um die von Ihnen ausdrücklich gewünschte Funktion
+      bereitzustellen, und bedarf daher keiner Einwilligung (§ 25 Abs. 2 Nr. 2
+      Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz, TDDDG).
+    </p>
+
+    <h3 id="kontakt">5. Kontakt per E-Mail</h3>
+    <p>
+      Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre E-Mail-Adresse,
+      Ihren Namen und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu
+      beantworten. Die E-Mails werden bei meinem E-Mail-Anbieter gespeichert,
+      der sie in meinem Auftrag verarbeitet.<br />
+      <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. f DSGVO (mein
+      berechtigtes Interesse, Anfragen zu beantworten) bzw. Art. 6 Abs. 1 lit.
+      b DSGVO, wenn Ihre Anfrage auf einen Vertrag abzielt.<br />
+      <strong>Speicherdauer:</strong> Ich lösche Ihre Nachricht, sobald sie
+      nicht mehr erforderlich ist, in der Regel nach abschließender Bearbeitung
+      der Anfrage, sofern keine gesetzlichen Aufbewahrungspflichten
+      entgegenstehen.
+    </p>
+
+    <h3 id="links">6. Links zu anderen Websites</h3>
+    <p>
+      Diese Website enthält einfache Links, etwa zu LinkedIn, XING, Twitter,
+      GitHub und zu Publikationen. Beim Aufruf dieser Website werden dabei keine
+      Daten an die verlinkten Anbieter übertragen. Erst wenn Sie einen Link
+      anklicken, gelangen Sie auf die Seite des jeweiligen Anbieters; dort
+      gelten dessen Datenschutzbestimmungen.
+    </p>
+
+    <h3 id="rechte">7. Ihre Rechte</h3>
+    <p>Sie haben nach der DSGVO folgende Rechte:</p>
+    <ul>
+      <li>Auskunft über die zu Ihrer Person verarbeiteten Daten (Art. 15),</li>
+      <li>Berichtigung unrichtiger Daten (Art. 16),</li>
+      <li>Löschung (Art. 17),</li>
+      <li>Einschränkung der Verarbeitung (Art. 18),</li>
+      <li>Datenübertragbarkeit (Art. 20).</li>
+    </ul>
+    <p class="font-semibold">
+      Widerspruchsrecht (Art. 21 DSGVO): Soweit ich Daten auf Grundlage von
+      Art. 6 Abs. 1 lit. f DSGVO verarbeite, können Sie aus Gründen, die sich
+      aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch gegen die
+      Verarbeitung einlegen. Ich verarbeite die Daten dann nicht mehr, es sei
+      denn, ich kann zwingende schutzwürdige Gründe nachweisen, die Ihre
+      Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung,
+      Ausübung oder Verteidigung von Rechtsansprüchen.
+    </p>
+    <p>
+      Zur Ausübung Ihrer Rechte genügt eine formlose Nachricht an
+      <a href={`mailto:${email}`}>{email}</a>.
+    </p>
+    <p>
+      <strong>Beschwerderecht (Art. 77 DSGVO):</strong> Sie können sich bei
+      einer Datenschutz-Aufsichtsbehörde beschweren, insbesondere in dem
+      Mitgliedstaat Ihres Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts
+      des mutmaßlichen Verstoßes. Für mich zuständig ist die Landesbeauftragte
+      für Datenschutz und Informationsfreiheit Nordrhein-Westfalen,
+      Kavalleriestraße 2–4, 40213 Düsseldorf,
+      <a href="https://www.ldi.nrw.de">www.ldi.nrw.de</a>.
+    </p>
+
+    <h3 id="sonstiges">8. Sonstiges</h3>
+    <p>
+      Sie sind weder gesetzlich noch vertraglich verpflichtet, personenbezogene
+      Daten bereitzustellen. Ohne die in Abschnitt 3 genannten technischen
+      Daten kann die Website jedoch nicht ausgeliefert werden. Eine
+      automatisierte Entscheidungsfindung einschließlich Profiling findet nicht
+      statt.
+    </p>
+    <p>
+      Die Verbindung zu dieser Website ist per TLS verschlüsselt (erkennbar an
+      „https://“ in der Adresszeile).
+    </p>
+    <p>
+      Ich passe diese Datenschutzerklärung an, sobald sich die Website oder die
+      Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.
+    </p>
+  </section>
+
   <footer class="pb-8">
     <BackLink />
   </footer>
 </Base>
+
+<style>
+  @reference "../styles/global.css";
+
+  .legal h2 {
+    @apply pt-4 text-xl font-bold;
+  }
+  .legal h3 {
+    @apply pt-2 text-lg font-semibold;
+  }
+  .legal ul {
+    @apply list-disc pl-6;
+  }
+  .legal a {
+    @apply text-sky-700 hover:underline;
+  }
+</style>
