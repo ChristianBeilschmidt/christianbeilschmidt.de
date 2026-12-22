@@ -5,9 +5,9 @@
  * - Noto Sans: body text (imported in Base.astro)
  * - Noto Sans Symbols 2: symbols such as ✓ ★ ✉ ⚠ (imported in Base.astro)
  * - Noto Sans Math: arrows and math such as ↵ ⇒ ≤ ∞ (declared below)
- * - M PLUS Rounded 1c: title lettering (imported in Base.astro)
+ * - Newsreader: headings, with the optical-size axis (imported in Base.astro)
  * The browser downloads a fallback font only if the page contains one of its characters.
- * The generic `sans-serif` is just a last resort if a font file fails to load.
+ * The generic `sans-serif`/`serif` is just a last resort if a font file fails to load.
  */
 
 /*
@@ -29,5 +29,17 @@
 @theme {
   --font-sans:
     "Noto Sans Variable", "Noto Sans Symbols 2", "Noto Sans Math", sans-serif;
-  --font-title: "M PLUS Rounded 1c", sans-serif;
+  --font-serif:
+    "Newsreader Variable", "Noto Sans Symbols 2", "Noto Sans Math", serif;
+
+  /* Ink in four steps, hairlines, and one accent (petrol). */
+  --color-ink: #1c2430;
+  --color-ink-soft: #3a4350;
+  --color-ink-nav: #4a5361;
+  --color-muted: #6b7380;
+  --color-line: #e6e8ec;
+  --color-line-soft: #f0f1f4;
+  --color-button-line: #cdd2d9;
+  --color-petrol: #0b4f75;
+  --color-petrol-dark: #06324b;
 }

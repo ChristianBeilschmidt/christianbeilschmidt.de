@@ -1,17 +1,46 @@
 ---
-import type { Lang } from "../i18n/ui";
+import { homePath, useTranslations, type Lang } from "../i18n/ui";
 import LanguageSwitch from "./LanguageSwitch.astro";
 
 interface Props {
+  /** Language of the page text. */
   lang: Lang;
+  /** Language shown by the switcher; omit on pages that exist in one language only. */
+  current?: Lang;
 }
 
-const { lang } = Astro.props;
+const { lang, current } = Astro.props;
+const t = useTranslations(lang);
+const home = homePath[lang];
+const sections = [
+  ["work", t("nav.work")],
+  ["publications", t("nav.publications")],
+  ["education", t("nav.education")],
+  ["contact", t("nav.contact")],
+] as const;
 ---
 
-<header class="flex items-baseline justify-between gap-4 pt-4 font-title font-black tracking-wider whitespace-nowrap text-slate-600 uppercase">
-  <span class="text-lg sm:text-2xl">
-    <span class="text-slate-400">Dr.</span> Christian Beilschmidt
-  </span>
-  <LanguageSwitch current={lang} />
+<header class="flex flex-wrap items-center justify-between gap-4 border-b border-line py-[clamp(20px,4vw,32px)]">
+  <a
+    href={home}
+    class="font-serif text-[clamp(17px,2vw,20px)] font-medium text-ink no-underline"
+  >
+    <span class="text-muted">Dr.</span> Christian Beilschmidt
+  </a>
+  <div class="flex items-center gap-7 text-[15px]">
+    <nav aria-label={t("nav.main")} class="hidden items-center gap-7 md:flex">
+      {sections.map(([id, label]) => (
+        <a
+          href={`${home}#${id}`}
+          class="text-ink-nav no-underline hover:text-ink"
+        >
+          {label}
+        </a>
+      ))}
+    </nav>
+    <span class="hidden text-button-line md:inline" aria-hidden="true">
+      |
+    </span>
+    <LanguageSwitch current={current} />
+  </div>
 </header>

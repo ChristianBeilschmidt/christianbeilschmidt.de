@@ -1,67 +1,111 @@
-import type { ImageMetadata } from "astro";
 import type { Lang } from "../i18n/ui";
-import linkedin from "../assets/img/linkedin.png";
-import xing from "../assets/img/xing.png";
-import twitter from "../assets/img/twitter.png";
 
-export interface Social {
+export interface Link {
   name: string;
   url: string;
-  icon: ImageMetadata;
+  /** SVG path in a 24×24 viewBox, drawn in the current text color. */
+  icon: string;
 }
 
-export const socials: Social[] = [
+/*
+ * Brand icons: GitHub and XING from simple-icons (CC0-1.0,
+ * https://simpleicons.org); LinkedIn and the Twitter bird from earlier
+ * simple-icons releases, as current releases no longer include them.
+ */
+const icons = {
+  linkedin:
+    "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
+  xing: "M18.188 0c-.517 0-.741.325-.927.66 0 0-7.455 13.224-7.702 13.657.015.024 4.919 9.023 4.919 9.023.17.308.436.66.967.66h3.454c.211 0 .375-.078.463-.22.089-.151.089-.346-.009-.536l-4.879-8.916c-.004-.006-.004-.016 0-.022L22.139.756c.095-.191.097-.387.006-.535C22.056.078 21.894 0 21.686 0h-3.498zM3.648 4.74c-.211 0-.385.074-.473.216-.09.149-.078.339.02.531l2.34 4.05c.004.01.004.016 0 .021L1.86 16.051c-.099.188-.093.381 0 .529.085.142.239.234.45.234h3.461c.518 0 .766-.348.945-.667l3.734-6.609-2.378-4.155c-.172-.315-.434-.659-.962-.659H3.648v.016z",
+  twitter:
+    "M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z",
+  github:
+    "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12",
+};
+
+/** Contact links, shown as buttons in the contact section. */
+export const contacts: Link[] = [
   {
     name: "LinkedIn",
     url: "https://www.linkedin.com/in/christian-beilschmidt/",
-    icon: linkedin,
+    icon: icons.linkedin,
   },
   {
     name: "XING",
     url: "https://www.xing.com/profile/Christian_Beilschmidt",
-    icon: xing,
+    icon: icons.xing,
   },
   {
     name: "Twitter",
     url: "https://twitter.com/cbeilschmidt",
-    icon: twitter,
+    icon: icons.twitter,
+  },
+  {
+    name: "GitHub",
+    url: "https://github.com/ChristianBeilschmidt",
+    icon: icons.github,
+  },
+];
+
+export interface Project {
+  name: string;
+  url: string;
+  description: Record<Lang, string>;
+}
+
+/** Selected open-source projects I contribute to. */
+export const projects: Project[] = [
+  {
+    name: "geo-engine/geoengine",
+    url: "https://github.com/geo-engine/geoengine",
+    description: {
+      de: "Die Geo-Engine-Plattform für raumzeitliche Geodatenverarbeitung, in Rust",
+      en: "The Geo Engine platform for spatio-temporal geodata processing, in Rust",
+    },
+  },
+  {
+    name: "georust/gdal",
+    url: "https://github.com/georust/gdal",
+    description: {
+      de: "Rust-Bindings für die Geodaten-Bibliothek GDAL",
+      en: "Rust bindings for the GDAL geodata library",
+    },
+  },
+  {
+    name: "georust/ogcapi",
+    url: "https://github.com/georust/ogcapi",
+    description: {
+      de: "Bausteine für die OGC-API-Standards in Rust",
+      en: "Building blocks for the OGC API standards in Rust",
+    },
   },
 ];
 
 export interface Degree {
+  year: number;
   degree: Record<Lang, string>;
   institution: Record<Lang, string>;
 }
 
 export const education: Degree[] = [
   {
+    year: 2019,
     degree: {
-      de: "Dr. rer. nat. Informatik, 2019",
-      en: "Dr. rer. nat. Computer Science, 2019",
+      de: "Dr. rer. nat. Informatik",
+      en: "Dr. rer. nat. Computer Science",
     },
     institution: {
       de: "Philipps-Universität Marburg",
-      en: "Philipps University Marburg, Germany",
+      en: "Philipps University Marburg",
     },
   },
   {
-    degree: {
-      de: "M. Sc. Informatik, 2013",
-      en: "M. Sc. Computer Science, 2013",
-    },
-    institution: {
-      de: "Universität Bonn",
-      en: "University of Bonn, Germany",
-    },
+    year: 2013,
+    degree: { de: "M. Sc. Informatik", en: "M. Sc. Computer Science" },
+    institution: { de: "Universität Bonn", en: "University of Bonn" },
   },
   {
-    degree: {
-      de: "B. Sc. Informatik, 2012",
-      en: "B. Sc. Computer Science, 2012",
-    },
-    institution: {
-      de: "Universität Bonn",
-      en: "University of Bonn, Germany",
-    },
+    year: 2012,
+    degree: { de: "B. Sc. Informatik", en: "B. Sc. Computer Science" },
+    institution: { de: "Universität Bonn", en: "University of Bonn" },
   },
 ];

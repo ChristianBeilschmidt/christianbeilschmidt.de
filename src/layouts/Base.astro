@@ -1,5 +1,5 @@
 ---
-import "@fontsource/m-plus-rounded-1c/latin-900.css";
+import "@fontsource-variable/newsreader/opsz.css";
 import "@fontsource-variable/noto-sans/wght.css";
 import "@fontsource/noto-sans-symbols-2/400.css";
 import "../styles/global.css";
@@ -59,7 +59,9 @@ const alternateLinks = (Object.keys(languages) as Lang[])
     )}
     <title>{title}</title>
   </head>
-  <body class="container mx-auto max-w-5xl space-y-8 bg-slate-50 px-8 sm:px-16">
-    <slot />
+  <body class="bg-white font-sans text-ink antialiased">
+    <div class="mx-auto max-w-[1080px] px-[clamp(20px,5vw,40px)]">
+      <slot />
+    </div>
   </body>
 </html>

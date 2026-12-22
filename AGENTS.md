@@ -60,7 +60,8 @@ talks, abstracts, …).
 It is an Astro content collection defined in `src/content.config.ts`, so a wrong
 `type` or missing field fails the build.
 Entries with `"selected": true` appear on the start page, sorted newest first.
-Social links and education stay in `src/data/profile.ts`.
+Contact links (with brand icons), open-source projects and education stay in
+`src/data/profile.ts`.
 
 **Keeping publications up to date.** The list is maintained by hand and has to
 be refreshed from time to time against these sources:
@@ -81,11 +82,13 @@ entries.
 **Fonts: no system fonts.** The owner requires that every glyph comes from a
 self-hosted web font (Fontsource), on every OS:
 
-- Body: Noto Sans (variable), with Noto Sans Symbols 2 and Noto Sans Math as
-  glyph fallbacks for arrows, math and symbols; title lettering: M PLUS Rounded
-  1c (Latin subset, weight 900).
+- Body: Noto Sans (variable); headings: Newsreader (variable, imported via
+  `opsz.css` so the optical-size axis is active; 300 for the large name, 400 for
+  other headings, 500 for the header name).
+  Noto Sans Symbols 2 and Noto Sans Math are glyph fallbacks in both stacks for
+  arrows, math and symbols.
   Imports are in `Base.astro`, the stacks in `src/styles/global.css`
-  (`--font-sans`, `--font-title`).
+  (`--font-sans`, `--font-serif`).
 - Noto Sans Math is declared by hand in `global.css`, because Fontsource's CSS
   limits it to the Latin range.
 - Don't use `font-mono`/`<code>`/`<pre>` (they fall back to system monospace
@@ -95,6 +98,16 @@ self-hosted web font (Fontsource), on every OS:
 
 **Tailwind 4.** Configuration lives in CSS (`@theme` in `global.css`); there is
 no `tailwind.config.js`.
+
+**Design.** Calm, text-led layout: white ground, hairline dividers, serif
+headings, one accent color.
+The palette is defined in `@theme` (`ink`, `ink-soft`, `ink-nav`, `muted`,
+`line`, `line-soft`, `button-line`, `petrol`, `petrol-dark`); use these tokens
+instead of Tailwind's default colors.
+All text colors pass WCAG AA on white.
+The start page sections use `src/components/Section.astro` (label column plus
+content); sizes scale with `clamp()`, and the header navigation is hidden below
+the `md` breakpoint.
 
 **HTML compression is off** (`compressHTML: false` in `astro.config.mjs`)
 because it removed the space between text and a following inline link at line

@@ -24,7 +24,7 @@ npm run lint     # check formatting and lint Markdown
 - Texts of the start page: `src/i18n/ui.ts`
 - Publications (entries with `"selected": true` appear on the start page):
   `src/data/publications.json`
-- Social links and education: `src/data/profile.ts`
+- Contact links, open-source projects and education: `src/data/profile.ts`
 - Legal notice and privacy policy: `src/pages/impress.astro`
 
 Pushes to `main` are built and deployed to GitHub Pages by
@@ -46,7 +46,7 @@ Fontsource:
   its `@font-face` is declared in `src/styles/global.css`
   - all Noto fonts: SIL Open Font License 1.1,
     [source](https://github.com/notofonts)
-- M PLUS Rounded 1c via
-  [`@fontsource/m-plus-rounded-1c`](https://fontsource.org/fonts/m-plus-rounded-1c)
-  ([source](https://github.com/coz-m/MPLUS_FONTS))
+- Newsreader (headings, with optical sizes) via
+  [`@fontsource-variable/newsreader`](https://fontsource.org/fonts/newsreader)
+  ([source](https://github.com/productiontype/Newsreader))
   - SIL Open Font License 1.1

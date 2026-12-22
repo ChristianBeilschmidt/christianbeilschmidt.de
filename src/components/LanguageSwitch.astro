@@ -11,21 +11,24 @@ const t = useTranslations(current ?? "de");
 const langs = Object.keys(languages) as Lang[];
 ---
 
-<nav aria-label={t("nav.languageSwitch")} class="text-sm sm:text-base">
+<nav
+  aria-label={t("nav.languageSwitch")}
+  class="text-[13px] tracking-[0.08em] text-ink-nav"
+>
   {langs.map((l, i) => (
     <>
-      {i > 0 && <span class="text-slate-300"> / </span>}
+      {i > 0 && <span aria-hidden="true"> · </span>}
       {l === current ? (
-        <span class="text-slate-600" aria-current="page">
+        <strong class="font-semibold text-petrol" aria-current="page">
           {languages[l]}
-        </span>
+        </strong>
       ) : (
         <a
           href={homePath[l]}
           hreflang={l}
           lang={l}
           data-lang={l}
-          class="text-slate-400 hover:text-slate-600 hover:underline"
+          class="inline-block py-3 text-ink-nav no-underline hover:text-ink"
         >
           {languages[l]}
         </a>

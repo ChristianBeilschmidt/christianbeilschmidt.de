@@ -1,15 +1,14 @@
 ---
 import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import SiteHeader from "./SiteHeader.astro";
 import SiteFooter from "./SiteFooter.astro";
-import Card from "./Card.astro";
+import Section from "./Section.astro";
 import { homePath, useTranslations, type Lang } from "../i18n/ui";
-import { getCollection } from "astro:content";
-import { education, socials } from "../data/profile";
+import { contacts, education, projects } from "../data/profile";
 import me from "../assets/img/me.png";
 import geoEngine from "../assets/img/geo-engine.png";
-import githubLogo from "../assets/img/GitHub_Logo_White.png";
 
 interface Props {
   lang: Lang;
@@ -23,6 +22,11 @@ const selectedPublications = (
 )
   .map(({ data }) => data)
   .sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
+
+const pill =
+  "inline-flex min-h-12 items-center gap-2.5 rounded-full border border-button-line px-[22px] text-[15px] text-ink no-underline hover:border-ink";
+const linkArrow =
+  "text-[15px] text-petrol underline-offset-4 hover:text-petrol-dark";
 ---
 
 <Base
@@ -31,113 +35,177 @@ const selectedPublications = (
   alternates={homePath}
   languageRedirect={lang === "de"}
 >
-  <SiteHeader lang={lang} />
+  <SiteHeader lang={lang} current={lang} />
 
-  <main class="flex flex-col-reverse items-center justify-between gap-8 pt-8 lg:flex-row">
-    <div>
-      <h1 class="text-4xl font-bold text-sky-700">{t("hero.greeting")}</h1>
-      <h2 class="pt-4 pb-8 text-xl font-bold text-slate-400 uppercase">
-        {t("hero.subtitle")}
-      </h2>
-      <hr class="w-16 border-t-2 border-gray-300" />
-      <p class="max-w-prose pt-8 pb-8 text-lg">{t("hero.intro")}</p>
-    </div>
-    <Image
-      src={me}
-      alt={t("hero.imageAlt")}
-      class="h-fit w-60 rounded-full"
-      loading="eager"
-    />
-  </main>
-
-  <hr class="w-full border-t border-gray-300 pb-4" />
-
-  <section class="grid grid-cols-1 gap-4 md:grid-cols-3">
-    <Card class="md:col-span-2">
-      <Image src={geoEngine} alt="Geo Engine" class="w-auto sm:h-14" />
-      <p class="py-4 text-justify hyphens-auto">{t("geoEngine.text")}</p>
-      <p>
+  <main>
+    <section class="flex flex-wrap items-center gap-x-16 gap-y-12 pt-[clamp(48px,10vw,112px)] pb-[clamp(56px,9vw,104px)]">
+      <div class="min-w-0 flex-[999_1_520px]">
+        <p class="mb-6 text-sm font-medium tracking-[0.14em] text-petrol uppercase">
+          {t("hero.tagline")}
+        </p>
+        <h1 class="font-serif text-[clamp(42px,9vw,72px)] leading-[1.05] font-normal tracking-[-0.01em] md:font-light">
+          Dr. Christian
+          <br />
+          Beilschmidt
+        </h1>
+        <p class="mt-8 max-w-[34em] text-[clamp(17px,2.2vw,20px)] leading-relaxed text-ink-soft">
+          {t("hero.intro")}
+        </p>
         <a
-          href="https://www.geoengine.de"
-          class="text-slate-600 hover:text-slate-800 hover:underline"
+          href="#contact"
+          class="mt-10 inline-flex min-h-12 items-center rounded-full bg-petrol px-6 text-[15px] font-medium text-white no-underline hover:bg-petrol-dark"
         >
-          www.geoengine.de
+          {t("hero.cta")}
         </a>
-      </p>
-    </Card>
+      </div>
+      <div class="flex flex-[1_1_240px] justify-center">
+        <Image
+          src={me}
+          alt={t("hero.imageAlt")}
+          widths={[300, 600]}
+          sizes="300px"
+          class="aspect-square w-[clamp(200px,28vw,300px)] rounded-full object-cover"
+          loading="eager"
+        />
+      </div>
+    </section>
 
-    <Card variant="dark">
-      <Image src={githubLogo} alt="GitHub" class="h-14 w-auto" />
-      <p class="py-4 text-justify text-white hyphens-auto">
-        {t("github.text")}
-      </p>
-      <p>
-        <a
-          href="https://github.com/ChristianBeilschmidt"
-          class="text-slate-100 hover:text-white hover:underline"
-        >
-          github.com/&ZeroWidthSpace;ChristianBeilschmidt
-        </a>
-      </p>
-    </Card>
+    <Section id="work" title={t("work.title")}>
+      <div class="flex flex-wrap items-start gap-8">
+        <div class="w-36 flex-none">
+          <Image src={geoEngine} alt="Geo Engine" class="h-10 w-auto" />
+        </div>
+        <div class="min-w-0 flex-[1_1_260px]">
+          <h3 class="mb-2 font-serif text-[clamp(22px,3vw,28px)] font-normal">
+            Geo Engine GmbH
+          </h3>
+          <p class="mb-3 text-sm text-muted">{t("geoEngine.role")}</p>
+          <p class="mb-4 max-w-[38em] text-[17px] leading-[1.65] text-ink-soft">
+            {t("geoEngine.text")}
+          </p>
+          <a href="https://www.geoengine.de" class={linkArrow}>
+            geoengine.de →
+          </a>
+        </div>
+      </div>
+      <div class="mt-10 flex flex-wrap items-start gap-8 border-t border-line-soft pt-10">
+        <div class="w-36 flex-none">
+          <div class="flex size-10 items-center justify-center rounded-[10px] bg-ink">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#fff"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="min-w-0 flex-[1_1_260px]">
+          <h3 class="mb-2 font-serif text-[clamp(22px,3vw,28px)] font-normal">
+            {t("openSource.title")}
+          </h3>
+          <p class="mb-4 max-w-[38em] text-[17px] leading-[1.65] text-ink-soft">
+            {t("openSource.text")}
+          </p>
+          <ul class="mb-5 list-none border-t border-line-soft p-0">
+            {projects.map((p) => (
+              <li class="border-b border-line-soft">
+                <a
+                  href={p.url}
+                  class="group flex flex-col gap-1 py-3 no-underline"
+                >
+                  <span class="font-serif text-[19px] text-ink group-hover:underline">
+                    {p.name}
+                  </span>
+                  <span class="text-[15px] text-muted">
+                    {p.description[lang]}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href="https://github.com/ChristianBeilschmidt" class={linkArrow}>
+            github.com/ChristianBeilschmidt →
+          </a>
+        </div>
+      </div>
+    </Section>
 
-    <Card variant="slate" class="md:row-span-2">
-      <h3 class="text-xl font-black text-slate-600">
-        {t("publications.title")}
-      </h3>
-      <div class="py-4 pl-4">
-        <ol class="list-outside list-disc" lang="en">
-          {selectedPublications.map((p) => (
-            <li class="text-slate-800">
-              <span class="text-slate-600">{p.authors.join(", ")}:</span>
-              <br />
+    <Section id="publications" title={t("publications.title")}>
+      <ol lang="en" class="m-0 list-none p-0">
+        {selectedPublications.map((p) => (
+          <li class="flex gap-[clamp(16px,3vw,32px)] border-b border-line-soft py-5">
+            <span class="w-12 flex-none text-[15px] font-medium text-petrol tabular-nums">
+              {p.year}
+            </span>
+            <div class="min-w-0">
               {p.url ? (
-                <a href={p.url} class="hover:underline">
+                <a
+                  href={p.url}
+                  class="font-serif text-[clamp(18px,2.2vw,21px)] leading-snug text-ink no-underline hover:underline"
+                >
                   {p.title}
                 </a>
               ) : (
-                <span>{p.title}</span>
+                <span class="font-serif text-[clamp(18px,2.2vw,21px)] leading-snug">
+                  {p.title}
+                </span>
               )}
-              <br />
-              <span class="text-slate-600">{p.venue}</span>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </Card>
-
-    <Card class="md:col-span-2">
-      <h3 class="text-xl font-black text-slate-600">{t("social.title")}</h3>
-      <p class="pt-4 text-slate-600">{t("social.text")}</p>
-      <ol class="list-outside list-none py-4">
-        {socials.map((s, i) => (
-          <li class:list={["text-slate-800", i === 1 && "py-4 md:py-8"]}>
-            <a
-              href={s.url}
-              class="flex flex-row items-center gap-2 hover:underline"
-            >
-              <Image src={s.icon} alt="" class="h-16 w-auto" />
-              {s.name}
-            </a>
+              <p class="mt-2 text-sm leading-normal text-muted">
+                {p.authors.join(", ")} · <em>{p.venue}</em>
+              </p>
+            </div>
           </li>
         ))}
       </ol>
-    </Card>
+    </Section>
 
-    <Card variant="dark" class="md:col-span-2 md:col-start-2">
-      <h3 class="text-xl font-black text-slate-100">{t("education.title")}</h3>
-      <div class="py-4 pl-4">
-        <ol class="list-outside list-disc">
-          {education.map((e, i) => (
-            <li class:list={["text-slate-100", i === 1 && "py-4 md:py-8"]}>
-              <p>{e.degree[lang]}</p>
-              <p class="text-sm text-slate-200">{e.institution[lang]}</p>
-            </li>
-          ))}
-        </ol>
-      </div>
-    </Card>
-  </section>
+    <Section id="education" title={t("education.title")}>
+      <ul class="m-0 flex list-none flex-wrap gap-x-8 gap-y-7 p-0">
+        {education.map((e) => (
+          <li class="flex-[1_1_180px]">
+            <p class="text-[15px] font-medium text-petrol">{e.year}</p>
+            <p class="mt-2 mb-1 font-serif text-[21px]">{e.degree[lang]}</p>
+            <p class="text-sm text-muted">{e.institution[lang]}</p>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
+    <Section
+      id="contact"
+      title={t("contact.title")}
+      class="pb-[clamp(64px,9vw,96px)]"
+    >
+      <p class="mb-6 font-serif text-[clamp(24px,4vw,32px)] leading-snug">
+        {t("contact.text")}
+      </p>
+      <ul class="m-0 flex list-none flex-wrap gap-3 p-0">
+        {contacts.map((c) => (
+          <li>
+            <a href={c.url} class={pill}>
+              <svg
+                viewBox="0 0 24 24"
+                width="18"
+                height="18"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d={c.icon}></path>
+              </svg>
+              {c.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+  </main>
 
   <SiteFooter lang={lang} />
 </Base>
