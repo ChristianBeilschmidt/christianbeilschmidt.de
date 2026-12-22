@@ -5,7 +5,8 @@ import SiteHeader from "./SiteHeader.astro";
 import SiteFooter from "./SiteFooter.astro";
 import Card from "./Card.astro";
 import { homePath, useTranslations, type Lang } from "../i18n/ui";
-import { education, publications, socials } from "../data/profile";
+import { getCollection } from "astro:content";
+import { education, socials } from "../data/profile";
 import me from "../assets/img/me.png";
 import geoEngine from "../assets/img/geo-engine.png";
 import githubLogo from "../assets/img/GitHub_Logo_White.png";
@@ -16,6 +17,12 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+
+const selectedPublications = (
+  await getCollection("publications", ({ data }) => data.selected)
+)
+  .map(({ data }) => data)
+  .sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
 ---
 
 <Base
@@ -80,11 +87,17 @@ const t = useTranslations(lang);
       <div class="py-4 pl-4">
         <ol class="list-outside list-disc" lang="en">
           {
-            publications.map((p) => (
+            selectedPublications.map((p) => (
               <li class="text-slate-800">
-                <span class="text-slate-600">{p.authors}:</span>
+                <span class="text-slate-600">{p.authors.join(", ")}:</span>
                 <br />
-                <span>{p.title}</span>
+                {p.url ? (
+                  <a href={p.url} class="hover:underline">
+                    {p.title}
+                  </a>
+                ) : (
+                  <span>{p.title}</span>
+                )}
                 <br />
                 <span class="text-slate-600">{p.venue}</span>
               </li>

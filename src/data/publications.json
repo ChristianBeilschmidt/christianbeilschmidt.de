@@ -1,0 +1,666 @@
+[
+  {
+    "id": "2026-ai-biodynamics-artificial-intelligence",
+    "title": "AI-BioDynamics: Artificial Intelligence for Biodiversity Mapping and Conservation Decision-Making",
+    "authors": [
+      "Seonyoung Park",
+      "Minji Koh",
+      "Haedam Baek",
+      "Minsu Cho",
+      "Byung-gil Kim",
+      "Zeyd Boukhers",
+      "Gyunam Park",
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-16158",
+    "year": 2026,
+    "type": "abstract",
+    "url": "https://doi.org/10.5194/egusphere-egu26-16158"
+  },
+  {
+    "id": "2026-from-biodiversity-research-to",
+    "title": "From Biodiversity Research to Report-ready Metrics: Biodiversity Indicators as Services based on Geo Engine",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "World Biodiversity Forum 2026, Davos, Switzerland, 14–19 Jun 2026, WBF2026-170",
+    "year": 2026,
+    "type": "abstract",
+    "url": "https://doi.org/10.5194/wbf2026-170"
+  },
+  {
+    "id": "2026-ml-mit-satellitenbildern-in",
+    "title": "ML mit Satellitenbildern in der Geo Engine: Eine Operationalisierung von ML-Diensten",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "FOSSGIS 2026",
+    "year": 2026,
+    "type": "talk",
+    "url": "https://pretalx.com/fossgis2026/talk/LKYU7Q/"
+  },
+  {
+    "id": "2025-from-theory-to-practice",
+    "title": "From Theory to Practice: Demonstrators of FAIR Data Spaces Across Different Sectors",
+    "authors": [
+      "Nikolaus Glombiewski",
+      "Zeyd Boukhers",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Artur Piet",
+      "Robert Pietrzynski",
+      "Mehrshad Jaberansary",
+      "Macedo Maia",
+      "Sebastian Beyvers",
+      "Yeliz Üçer Yediel",
+      "Muhammad Hamza Akhtar",
+      "Heiner Oberkampf",
+      "Jonathan Hartman",
+      "Bernhard Seeger",
+      "Christoph Lange"
+    ],
+    "venue": "SAC 2025: 509-513",
+    "year": 2025,
+    "type": "conference",
+    "url": "https://doi.org/10.1145/3672608.3707987"
+  },
+  {
+    "id": "2025-integrating-ai-into-research",
+    "title": "Integrating AI into Research Data Workflows: Leveraging ONNX Models within Geo Engine for Analyzing Biodiversity Data",
+    "authors": [
+      "Christian Beilschmidt",
+      "Dominik Brandenstein",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "2nd Conference on Research Data Infrastructure (CoRDI) 2025",
+    "year": 2025,
+    "type": "conference",
+    "url": "https://doi.org/10.5281/zenodo.16736158",
+    "selected": true
+  },
+  {
+    "id": "2025-the-case-for-xcip",
+    "title": "The Case for XCIP: Bridging User and Data Provider Expectations in Research Infrastructures",
+    "authors": [
+      "Dominik Brandenstein",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Nikolaus Glombiewski",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "BTW Workshops 2025: 93-103",
+    "year": 2025,
+    "type": "workshop",
+    "url": "https://doi.org/10.18420/BTW2025-115"
+  },
+  {
+    "id": "2025-a-dynamic-automated-map",
+    "title": "A Dynamic & Automated Map for Monitoring of Sugar Cane Cultivations in Smallholder Regions of Western Kenya – Leveraging Hyperspectral EnMAP Imagery in the Cloud with Geo Engine",
+    "authors": [
+      "Leander Leist",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Jörg Bendix"
+    ],
+    "venue": "Living Planet Symposium 2025",
+    "year": 2025,
+    "type": "talk",
+    "url": "https://lps25.esa.int/lps25-presentations/presentations/870/_870.pdf"
+  },
+  {
+    "id": "2025-biodiversitaetsindikatoren-aus-satellitendaten",
+    "title": "Biodiversitätsindikatoren aus Satellitendaten",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "NFDI-Podcast (4) 2025",
+    "year": 2025,
+    "type": "podcast",
+    "url": "https://youtu.be/pYjXFzKPQxo?si=onf2xY8XoLQWTvqd"
+  },
+  {
+    "id": "2025-eo-workflows-with-ml",
+    "title": "EO Workflows with ML Operators: Operationalizing ML application with Geo Engine’s processing engine",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Living Planet Symposium 2025",
+    "year": 2025,
+    "type": "talk",
+    "url": "https://lps25.esa.int/lps25-presentations/presentations/1283/_1283.pdf"
+  },
+  {
+    "id": "2025-towards-3m-px-enmap",
+    "title": "Towards 3m/px EnMAP Imagery: A Fusion-Based Hyperspectral Super-Resolution Approach for Improving Crop-Type Mapping in Smallholder Regions of Kenya",
+    "authors": [
+      "Leander Leist",
+      "Manuel Oed",
+      "Christian Beilschmidt",
+      "Jörg Bendix"
+    ],
+    "venue": "2nd EnMAP User Workshop 2025",
+    "year": 2025,
+    "type": "talk",
+    "url": "https://enmap.geographie-muenchen.de/"
+  },
+  {
+    "id": "2024-a-data-storage-analysis",
+    "title": "A Data Storage, Analysis, and Project Administration Engine (TMFdw) for Small-to Medium-Size Interdisciplinary Ecological Research Programs with Full Raster Data Capabilities",
+    "authors": [
+      "Paulina Grigusova",
+      "Christian Beilschmidt",
+      "Maik Dobbermann",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Pablo Sanchez",
+      "Nina Farwig",
+      "Jörg Bendix"
+    ],
+    "venue": "Data 2024",
+    "year": 2024,
+    "type": "journal",
+    "url": "https://doi.org/10.3390/data9120143"
+  },
+  {
+    "id": "2024-from-theory-to-practice",
+    "title": "From Theory to Practice: Demonstrators of FAIR Data Spaces Across Different Sectors",
+    "authors": [
+      "Nikolaus Glombiewski",
+      "Zeyd Boukhers",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Artur Piet",
+      "Robert Pietrzynski",
+      "Mehrshad Jaberansary",
+      "Macedo Maia",
+      "Sebastian Beyvers",
+      "Yeliz Üçer Yediel",
+      "Muhammad Hamza Akhtar",
+      "Heiner Oberkampf",
+      "Jonathan Hartman",
+      "Bernhard Seeger",
+      "Christoph Lange"
+    ],
+    "venue": "CoRR abs/2412.04969 (2024)",
+    "year": 2024,
+    "type": "preprint",
+    "url": "https://doi.org/10.48550/arXiv.2412.04969"
+  },
+  {
+    "id": "2023-geo-engine-workflow-driven",
+    "title": "Geo Engine: Workflow-driven Geospatial Portals for Data Science",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Datenbank Spektrum 2023",
+    "year": 2023,
+    "type": "journal",
+    "url": "https://doi.org/10.1007/s13222-023-00453-2",
+    "selected": true
+  },
+  {
+    "id": "2023-geo-engine-workflow-backed",
+    "title": "Geo Engine: Workflow-backed Geo Data Portals",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Philip Schweitzer",
+      "Bernhard Seeger"
+    ],
+    "venue": "BTW 2023: 837-849",
+    "year": 2023,
+    "type": "conference",
+    "url": "https://doi.org/10.18420/BTW2023-55"
+  },
+  {
+    "id": "2023-on-the-design-and",
+    "title": "On the Design and Implementation of Easy Access to External Spatiotemporal Datasets in NFDI",
+    "authors": [
+      "Christian Beilschmidt",
+      "Dominik Brandenstein",
+      "Johannes Drönner",
+      "Nikolaus Glombiewski",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "CoRDI 2023",
+    "year": 2023,
+    "type": "conference",
+    "url": "https://www.tib-op.org/ojs/index.php/CoRDI/article/view/360"
+  },
+  {
+    "id": "2022-building-interactive-spatio-temporal",
+    "title": "Building interactive spatio-temporal analysis portals with Geo Engine: A Digital teaching Tool for multi-spectral data",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "I. Workshop ‘EO Education’ 2022, EO College",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://science.eo-college.org/videos_ak_eo_education_2022/"
+  },
+  {
+    "id": "2022-geo-engine-ein-skalierbares",
+    "title": "Geo Engine: Ein skalierbares System für interaktive Geoanalysen in der Cloud",
+    "authors": [
+      "Christian Beilschmidt"
+    ],
+    "venue": "INNOspace Jahreskonferenz 2022",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://twitter.com/teamgeoengine/status/1567120869528375305"
+  },
+  {
+    "id": "2022-geo-engine-exploratory-data",
+    "title": "Geo Engine: Exploratory data analysis with spatio-temporal workflow processing",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "FOSS4G 2022",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://talks.osgeo.org/foss4g-2022/talk/review/Y33UJVHUC9S3YHLFZQNZ8SSZBRZUJXD8"
+  },
+  {
+    "id": "2022-geo-engine-leveraging-harmonized",
+    "title": "Geo Engine: Leveraging harmonized data access for interactive geo-analytics",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Körber",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Living Planet Symposium 2022",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://twitter.com/teamgeoengine/status/1529435763288465409/photo/1"
+  },
+  {
+    "id": "2022-geoanwendungen-und-verarbeitung-in",
+    "title": "Geoanwendungen und-verarbeitung in Rust: ein Einstieg in die GeoRust-Community",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "FOSSGIS 2022",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://doi.org/10.5446/56740"
+  },
+  {
+    "id": "2022-workflows-in-geo-engine",
+    "title": "Workflows in Geo Engine: Von der UI zum Python-Notebook und zurück",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner"
+    ],
+    "venue": "FOSSGIS 2022",
+    "year": 2022,
+    "type": "talk",
+    "url": "https://doi.org/10.5446/56783"
+  },
+  {
+    "id": "2021-geo-engine-a-flexible",
+    "title": "Geo Engine: A flexible Dashboard for Exploring and Analyzing Biodiversity Data",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig and Bernhard Seeger"
+    ],
+    "venue": "CS4BioDiversity (Workshop), INFORMATIK 2021",
+    "year": 2021,
+    "type": "workshop",
+    "url": "https://www.nfdi4biodiversity.org/de/cs4biodiversity/"
+  },
+  {
+    "id": "2021-data-management-101-with",
+    "title": "Data management 101 with NFDI4BioDiversity & GFBio",
+    "authors": [
+      "Judith Weber",
+      "Jimena Linares",
+      "Christian Beilschmidt"
+    ],
+    "venue": "Pre-Meeting Workshop, GfÖ Virtual Annual Meeting 2021",
+    "year": 2021,
+    "type": "tutorial",
+    "url": "https://gfoe-conference.de/index.php?cat=premeeting"
+  },
+  {
+    "id": "2021-geo-engine-data-fusion",
+    "title": "Geo Engine: Data Fusion inside your Data Portal",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig and Bernhard Seeger"
+    ],
+    "venue": "GfÖ Virtual Annual Meeting 2021",
+    "year": 2021,
+    "type": "talk",
+    "url": "https://gfoe-conference.de/WEBS/GFOe2020.pages.download/Detailed-Program.pdf"
+  },
+  {
+    "id": "2021-geo-engine-explorative-datenanalyse",
+    "title": "Geo Engine: Explorative Datenanalyse mit raum-zeitlicher Workflowverarbeitung",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig"
+    ],
+    "venue": "FOSSGIS 2021",
+    "year": 2021,
+    "type": "talk",
+    "url": "https://doi.org/10.5446/53871"
+  },
+  {
+    "id": "2020-building-the-next-generation",
+    "title": "Building the Next-Generation EBV Analyzer",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig and Bernhard Seeger"
+    ],
+    "venue": "GEO BON Open Science Conference & All Hands Meeting 2020",
+    "year": 2020,
+    "type": "talk",
+    "url": "https://conf2020.geobon.org/OSC2020/Oral-Flash_Prerecordings/4_Beilschmidt_Oral_Building_the_Next-Generation_EBV_Analyzer.mp4"
+  },
+  {
+    "id": "2020-geo-engine-explore-and",
+    "title": "Geo Engine: Explore and Combine Spatio-Temporal Data in the Cloud",
+    "authors": [
+      "Johannes Drönner",
+      "Christian Beilschmidt",
+      "Michael Mattig",
+      "Philip Schweitzer",
+      "Bernhard Seeger"
+    ],
+    "venue": "ECMWF Virtual workshop: Weather and climate in the cloud, 2020",
+    "year": 2020,
+    "type": "talk",
+    "url": "https://events.ecmwf.int/event/211/contributions/1870/attachments/974/1714/go"
+  },
+  {
+    "id": "2019-an-efficient-aggregation-and",
+    "title": "An Efficient Aggregation and Overlap Removal Algorithm for Circle Maps",
+    "authors": [
+      "Christian Beilschmidt",
+      "Michael Mattig",
+      "Thomas Fober",
+      "Bernhard Seeger"
+    ],
+    "venue": "GeoInformatica (2019) 23: 473",
+    "year": 2019,
+    "type": "journal",
+    "url": "https://doi.org/10.1007/s10707-019-00342-5",
+    "selected": true
+  },
+  {
+    "id": "2019-an-efficient-method-for",
+    "title": "An Efficient Method for Exploratory Data Visualization of Big Spatial Data on Commodity Hardware",
+    "authors": [
+      "Christian Beilschmidt",
+      "Michael Mattig",
+      "Thomas Fober",
+      "Bernhard Seeger"
+    ],
+    "venue": "INFORMATIK 2019",
+    "year": 2019,
+    "type": "conference",
+    "url": "https://doi.org/10.18420/inf2019_34"
+  },
+  {
+    "id": "2019-efficient-point-clustering-for",
+    "title": "Efficient Point Clustering for Visualization",
+    "authors": [
+      "Christian Beilschmidt"
+    ],
+    "venue": "Dissertation, Philipps-Universität Marburg 2019",
+    "year": 2019,
+    "type": "thesis",
+    "url": "https://doi.org/10.17192/z2019.0472"
+  },
+  {
+    "id": "2019-pretty-fly-for-a",
+    "title": "Pretty Fly for a VAT GUI: Visualizing Event Patterns for Flight Data",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Nikolaus Glombiewski",
+      "Christian Heigele",
+      "Jana Holznigenkemper",
+      "Anna Isenberg",
+      "Michael Körber",
+      "Michael Mattig",
+      "Andreas Morgen",
+      "Bernhard Seeger"
+    ],
+    "venue": "DEBS 2019: 224-227",
+    "year": 2019,
+    "type": "conference",
+    "url": "https://doi.org/10.1145/3328905.3332507"
+  },
+  {
+    "id": "2019-vat-to-the-future",
+    "title": "VAT to the Future: Extrapolating Visual Complex Event Processing",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Nikolaus Glombiewski",
+      "Michael Körber",
+      "Michael Mattig",
+      "Andreas Morgen",
+      "Bernhard Seeger"
+    ],
+    "venue": "OpenSky 2019: 25-36",
+    "year": 2019,
+    "type": "workshop",
+    "url": "https://www.easychair.org/publications/paper/P7xv"
+  },
+  {
+    "id": "2019-analyzing-essential-biodiversity-variables",
+    "title": "Analyzing Essential Biodiversity Variables with the VAT System",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Néstor Fernández",
+      "Christian Langer",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Biodiversity Information Science and Standards 3, e36319",
+    "year": 2019,
+    "type": "abstract",
+    "url": "https://doi.org/10.3897/biss.3.36319"
+  },
+  {
+    "id": "2018-kernel-based-cardinality-estimation",
+    "title": "Kernel-Based Cardinality Estimation on Metric Data",
+    "authors": [
+      "Michael Mattig",
+      "Thomas Fober",
+      "Christian Beilschmidt",
+      "Bernhard Seeger"
+    ],
+    "venue": "EDBT 2018",
+    "year": 2018,
+    "type": "conference",
+    "url": "https://doi.org/10.5441/002/edbt.2018.31"
+  },
+  {
+    "id": "2018-towards-an-ebv-analyzer",
+    "title": "Towards an EBV Analyzer based on VAT",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Néstor Fernández",
+      "Christian Langer",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "ICEI 2018: 10th International Conference on Ecological Informatics- Translating Ecological Data into Knowledge and Decisions in a Rapidly Changing World",
+    "year": 2018,
+    "type": "abstract",
+    "url": "https://doi.org/10.22032/dbt.37924"
+  },
+  {
+    "id": "2018-unter-welchen-klimabedingungen-waechst",
+    "title": "Unter welchen Klimabedingungen wächst meine Pflanze? – Mit dem GFBio-VAT Umweltdaten aus Verbreitungsdaten extrahieren",
+    "authors": [
+      "Marco Schmidt",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Gärtnerisch-Botanischer Brief 209 (2018): 79-81",
+    "year": 2018,
+    "type": "magazine",
+    "url": "https://agtl.org/wp-content/uploads/2018/11/gbb_209_leseprobe_web.pdf"
+  },
+  {
+    "id": "2017-vat-a-scientific-toolbox",
+    "title": "VAT: A Scientific Toolbox for Interactive Geodata Exploration",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Marco Schmidt",
+      "Christian Authmann",
+      "Aidin Niamir",
+      "Thomas Hickler",
+      "Bernhard Seeger"
+    ],
+    "venue": "Datenbank-Spektrum 17(3): 233-243 (2017)",
+    "year": 2017,
+    "type": "journal",
+    "url": "https://doi.org/10.1007/s13222-017-0266-5"
+  },
+  {
+    "id": "2017-a-linear-time-algorithm",
+    "title": "A Linear-Time Algorithm for the Aggregation and Visualization of Big Spatial Point Data",
+    "authors": [
+      "Christian Beilschmidt",
+      "Thomas Fober",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "SIGSPATIAL/GIS 2017: 73:1-73:4",
+    "year": 2017,
+    "type": "conference",
+    "url": "https://doi.org/10.1145/3139958.3140037",
+    "selected": true
+  },
+  {
+    "id": "2017-quality-measures-for-visual",
+    "title": "Quality Measures for Visual Point Clustering in Geospatial Mapping",
+    "authors": [
+      "Christian Beilschmidt",
+      "Thomas Fober",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "W2GIS 2017: 153-168",
+    "year": 2017,
+    "type": "conference",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-55998-8_10"
+  },
+  {
+    "id": "2017-vat-a-system-for",
+    "title": "VAT: A System for Data-Driven Biodiversity Research",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "EDBT 2017: 546-549",
+    "year": 2017,
+    "type": "conference",
+    "url": "https://openproceedings.org/2017/conf/edbt/paper-407.pdf"
+  },
+  {
+    "id": "2017-interactive-data-exploration-for",
+    "title": "Interactive Data Exploration for Geoscience",
+    "authors": [
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Marco Schmidt",
+      "Christian Authmann",
+      "Aidin Niamir",
+      "Thomas Hickler",
+      "Bernhard Seeger"
+    ],
+    "venue": "BTW (Workshops) 2017: 117-126",
+    "year": 2017,
+    "type": "workshop",
+    "url": "http://btw2017.informatik.uni-stuttgart.de/slidesandpapers/E1-15/paper_web.pdf"
+  },
+  {
+    "id": "2015-vat-a-system-for",
+    "title": "VAT: A System for Visualizing, Analyzing and Transforming Spatial Data in Science",
+    "authors": [
+      "Christian Authmann",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "Datenbank-Spektrum 15(3): 175-184 (2015)",
+    "year": 2015,
+    "type": "journal",
+    "url": "https://doi.org/10.1007/s13222-015-0197-y"
+  },
+  {
+    "id": "2015-rethinking-spatial-processing-in",
+    "title": "Rethinking Spatial Processing in Data-Intensive Science",
+    "authors": [
+      "Christian Authmann",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "BTW Workshops 2015: 161-170",
+    "year": 2015,
+    "type": "workshop",
+    "url": "http://www.btw-2015.de/res/proceedings/Workshops/DMS/Authmann-Rethinking_Spatial_Process.pdf"
+  },
+  {
+    "id": "2014-analytical-workflows-for-large",
+    "title": "Analytical Workflows for Large Data",
+    "authors": [
+      "Christian Authmann",
+      "Christian Beilschmidt",
+      "Johannes Drönner",
+      "Michael Mattig",
+      "Bernhard Seeger"
+    ],
+    "venue": "TDWG 2014 Symposium: Biodiversity Informatics workflows and services.",
+    "year": 2014,
+    "type": "abstract",
+    "url": "https://mbgocs.mobot.org/index.php/tdwg/2014/paper/view/674"
+  }
+]

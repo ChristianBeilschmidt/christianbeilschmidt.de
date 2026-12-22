@@ -4,34 +4,6 @@ import linkedin from "../assets/img/linkedin.png";
 import xing from "../assets/img/xing.png";
 import twitter from "../assets/img/twitter.png";
 
-export interface Publication {
-  authors: string;
-  title: string;
-  venue: string;
-}
-
-export const publications: Publication[] = [
-  {
-    authors:
-      "Christian Beilschmidt, Thomas Fober, Michael Mattig, Bernhard Seeger",
-    title:
-      "A Linear-Time Algorithm for the Aggregation and Visualization of Big Spatial Point Data.",
-    venue: "SIGSPATIAL/GIS 2017: 73:1-73:4",
-  },
-  {
-    authors:
-      "Christian Beilschmidt, Johannes Drönner, Nikolaus Glombiewski, Christian Heigele, Jana Holznigenkemper, Anna Isenberg, Michael Körber, Michael Mattig, Andreas Morgen, Bernhard Seeger",
-    title: "Pretty Fly for a VAT GUI: Visualizing Event Patterns for Flight Data.",
-    venue: "DEBS 2019: 224-227",
-  },
-  {
-    authors:
-      "Christian Beilschmidt, Johannes Drönner, Michael Mattig, Bernhard Seeger",
-    title: "VAT: A System for Data-Driven Biodiversity Research.",
-    venue: "EDBT 2017: 546-549",
-  },
-];
-
 export interface Social {
   name: string;
   url: string;
